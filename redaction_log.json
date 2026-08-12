@@ -1,0 +1,3211 @@
+{
+  "input": "/mnt/data/eff7e913-51dc-40a1-a8ea-580fa1f42faf.docx",
+  "output": "/mnt/data/pii_redaction_submission/redacted_output.docx",
+  "counts": {
+    "company_name": 231,
+    "address": 53,
+    "full_name": 206,
+    "phone": 32,
+    "email": 70
+  },
+  "redactions": [
+    {
+      "category": "company_name",
+      "original": "KSH INTERNATIONAL LIMITED",
+      "replacement": "Example Industries 1"
+    },
+    {
+      "category": "company_name",
+      "original": "KSH INTERNATIONAL LIMITED",
+      "replacement": "Example Industries 1"
+    },
+    {
+      "category": "company_name",
+      "original": "Bhandary Metal Extrusion Private Limited",
+      "replacement": "Example Industries 2"
+    },
+    {
+      "category": "company_name",
+      "original": "Bhandary Metal Extrusion Private Limited",
+      "replacement": "Example Industries 2"
+    },
+    {
+      "category": "company_name",
+      "original": "KSH International Private Limited",
+      "replacement": "Example Industries 3"
+    },
+    {
+      "category": "company_name",
+      "original": "KSH International Limited",
+      "replacement": "Example Industries 1"
+    },
+    {
+      "category": "address",
+      "original": "11/3, 11/4 and 11/5, Village Birdewadi, Chakan Taluka - Khed, Pune – 410 501, Maharashtra, India;",
+      "replacement": "101 Example Road, Pune, Maharashtra 411001, India"
+    },
+    {
+      "category": "address",
+      "original": "201, Tower 2, Montreal Business Centre, Off Pallod Farms, Baner, Pune – 411 045, Maharashtra, India;",
+      "replacement": "102 Example Road, Pune, Maharashtra 411002, India"
+    },
+    {
+      "category": "full_name",
+      "original": "Sarthak Malvadkar",
+      "replacement": "Alex Morgan 1"
+    },
+    {
+      "category": "phone",
+      "original": "+ 91 20 4505 3237",
+      "replacement": "+91 90000 00001"
+    },
+    {
+      "category": "email",
+      "original": "cs.connect@kshinternational.com",
+      "replacement": "alex.morgan1@example.com"
+    },
+    {
+      "category": "company_name",
+      "original": "KSH International Limited",
+      "replacement": "Example Industries 1"
+    },
+    {
+      "category": "address",
+      "original": "11/3, 11/4 and 11/5, Village Birdewadi, Chakan Taluka - Khed, Pune – 410 501, Maharashtra, India and its Corporate Office at 201, Tower 2, Montreal Business Centre, Off Pallod Farms, Baner, Pune – 411 045, Maharashtra, India.",
+      "replacement": "103 Example Road, Pune, Maharashtra 411003, India"
+    },
+    {
+      "category": "company_name",
+      "original": "CARE Analytics and Advisory Private Limited",
+      "replacement": "Example Industries 4"
+    },
+    {
+      "category": "full_name",
+      "original": "Kushal Subbayya Hegde",
+      "replacement": "Alex Morgan 2"
+    },
+    {
+      "category": "full_name",
+      "original": "Pushpa Kushal Hegde",
+      "replacement": "Alex Morgan 3"
+    },
+    {
+      "category": "full_name",
+      "original": "Rajesh Kushal Hegde",
+      "replacement": "Alex Morgan 4"
+    },
+    {
+      "category": "full_name",
+      "original": "Rohit Kushal Hegde",
+      "replacement": "Alex Morgan 5"
+    },
+    {
+      "category": "full_name",
+      "original": "Rakhi Girija Shetty",
+      "replacement": "Alex Morgan 6"
+    },
+    {
+      "category": "company_name",
+      "original": "Dhaulagiri Family Trust",
+      "replacement": "Example Industries 5"
+    },
+    {
+      "category": "company_name",
+      "original": "Everest Family Trust",
+      "replacement": "Example Industries 6"
+    },
+    {
+      "category": "company_name",
+      "original": "Makalu Family Trust",
+      "replacement": "Example Industries 7"
+    },
+    {
+      "category": "company_name",
+      "original": "Broad Family Trust",
+      "replacement": "Example Industries 8"
+    },
+    {
+      "category": "company_name",
+      "original": "Annapurna Family Trust",
+      "replacement": "Example Industries 9"
+    },
+    {
+      "category": "company_name",
+      "original": "Kanchenjunga Family Trust",
+      "replacement": "Example Industries 10"
+    },
+    {
+      "category": "company_name",
+      "original": "Waterloo Industrial Park VI Private Limited",
+      "replacement": "Example Industries 11"
+    },
+    {
+      "category": "full_name",
+      "original": "Kushal Subbayya Hegde",
+      "replacement": "Alex Morgan 2"
+    },
+    {
+      "category": "full_name",
+      "original": "Rajesh Kushal Hegde",
+      "replacement": "Alex Morgan 4"
+    },
+    {
+      "category": "full_name",
+      "original": "Rohit Kushal Hegde",
+      "replacement": "Alex Morgan 5"
+    },
+    {
+      "category": "full_name",
+      "original": "Rakhi Girija Shetty",
+      "replacement": "Alex Morgan 6"
+    },
+    {
+      "category": "full_name",
+      "original": "Sandesh Bhagwat",
+      "replacement": "Alex Morgan 7"
+    },
+    {
+      "category": "full_name",
+      "original": "Amod Joshi",
+      "replacement": "Alex Morgan 8"
+    },
+    {
+      "category": "full_name",
+      "original": "Sarthak Malvadkar",
+      "replacement": "Alex Morgan 1"
+    },
+    {
+      "category": "full_name",
+      "original": "Ganesh Prasad",
+      "replacement": "Alex Morgan 9"
+    },
+    {
+      "category": "company_name",
+      "original": "Kirtane & Pandit LLP",
+      "replacement": "Example Industries 12"
+    },
+    {
+      "category": "company_name",
+      "original": "Kirtane & Pandit LLP",
+      "replacement": "Example Industries 12"
+    },
+    {
+      "category": "company_name",
+      "original": "Kirtane & Pandit LLP",
+      "replacement": "Example Industries 12"
+    },
+    {
+      "category": "company_name",
+      "original": "Kirtane & Pandit LLP",
+      "replacement": "Example Industries 12"
+    },
+    {
+      "category": "company_name",
+      "original": "Care Analytics and Advisory Private Limited",
+      "replacement": "Example Industries 4"
+    },
+    {
+      "category": "company_name",
+      "original": "Al-Ahleia Switchgear Co.",
+      "replacement": "Example Industries 13"
+    },
+    {
+      "category": "company_name",
+      "original": "Bharat Bijlee Limited",
+      "replacement": "Example Industries 14"
+    },
+    {
+      "category": "company_name",
+      "original": "Georgia Transformer Corporation",
+      "replacement": "Example Industries 15"
+    },
+    {
+      "category": "company_name",
+      "original": "Nidec Industrial Automation India Private Limited",
+      "replacement": "Example Industries 16"
+    },
+    {
+      "category": "company_name",
+      "original": "Virginia Transformer Corporation",
+      "replacement": "Example Industries 17"
+    },
+    {
+      "category": "company_name",
+      "original": "Elantas Beck India Limited",
+      "replacement": "Example Industries 18"
+    },
+    {
+      "category": "company_name",
+      "original": "Hindalco Industries Limited",
+      "replacement": "Example Industries 19"
+    },
+    {
+      "category": "company_name",
+      "original": "Savli Copper Products Private Limited",
+      "replacement": "Example Industries 20"
+    },
+    {
+      "category": "company_name",
+      "original": "KSH International Private Limited",
+      "replacement": "Example Industries 3"
+    },
+    {
+      "category": "company_name",
+      "original": "Bhandary Metal Extrusion Private Limited",
+      "replacement": "Example Industries 2"
+    },
+    {
+      "category": "company_name",
+      "original": "KSH International Private Limited",
+      "replacement": "Example Industries 3"
+    },
+    {
+      "category": "full_name",
+      "original": "Rajesh Kushal Hegde",
+      "replacement": "Alex Morgan 4"
+    },
+    {
+      "category": "full_name",
+      "original": "Rohit Kushal Hegde",
+      "replacement": "Alex Morgan 5"
+    },
+    {
+      "category": "full_name",
+      "original": "Rohit Kushal Hegde",
+      "replacement": "Alex Morgan 5"
+    },
+    {
+      "category": "full_name",
+      "original": "Karunakar N. Bhandary",
+      "replacement": "Alex Morgan 10"
+    },
+    {
+      "category": "full_name",
+      "original": "Kushal Subbayya Hegde",
+      "replacement": "Alex Morgan 2"
+    },
+    {
+      "category": "full_name",
+      "original": "Narayna B. Shetty",
+      "replacement": "Alex Morgan 11"
+    },
+    {
+      "category": "full_name",
+      "original": "Jayaram N. Shetty",
+      "replacement": "Alex Morgan 12"
+    },
+    {
+      "category": "company_name",
+      "original": "Care Analytics and Advisory Private Limited",
+      "replacement": "Example Industries 4"
+    },
+    {
+      "category": "full_name",
+      "original": "Kushal Subbayya Hegde",
+      "replacement": "Alex Morgan 2"
+    },
+    {
+      "category": "full_name",
+      "original": "Rajesh Kushal Hegde",
+      "replacement": "Alex Morgan 4"
+    },
+    {
+      "category": "full_name",
+      "original": "Rohit Kushal Hegde",
+      "replacement": "Alex Morgan 5"
+    },
+    {
+      "category": "full_name",
+      "original": "Rakhi Girija Shetty",
+      "replacement": "Alex Morgan 6"
+    },
+    {
+      "category": "full_name",
+      "original": "Sandesh Bhagwat",
+      "replacement": "Alex Morgan 7"
+    },
+    {
+      "category": "full_name",
+      "original": "Amod Joshi",
+      "replacement": "Alex Morgan 8"
+    },
+    {
+      "category": "full_name",
+      "original": "Sarthak Malvadkar",
+      "replacement": "Alex Morgan 1"
+    },
+    {
+      "category": "full_name",
+      "original": "Ganesh Prasad",
+      "replacement": "Alex Morgan 9"
+    },
+    {
+      "category": "address",
+      "original": "Plot No. F-223, Supa Parner Industrial Park, Mauje Palve Khurd, Taluka Parner, Dist – Ahmednagar, Maharashtra – 414 301. The proposed plant will be developed in phases: Phase I, named Alpha I, with an installed capacity of 12,000 MT per annum, and Phase II, named Beta I, with a proposed installed capacity of 18,000 MT per annum. Currently, a consent to operate dated September 19, 2025, has been obtained from the Maharashtra Pollution Control Board for Phase I CTO and commercial production of Phase I commenced in September 2025. Phase II is currently under construction, and actual production has not yet commenced.",
+      "replacement": "104 Example Road, Pune, Maharashtra 411004, India"
+    },
+    {
+      "category": "company_name",
+      "original": "Care Ratings Limited",
+      "replacement": "Example Industries 21"
+    },
+    {
+      "category": "full_name",
+      "original": "Kushal Subbayya Hegde",
+      "replacement": "Alex Morgan 2"
+    },
+    {
+      "category": "full_name",
+      "original": "Pushpa Kushal Hegde",
+      "replacement": "Alex Morgan 3"
+    },
+    {
+      "category": "full_name",
+      "original": "Rajesh Kushal Hegde",
+      "replacement": "Alex Morgan 4"
+    },
+    {
+      "category": "full_name",
+      "original": "Rohit Kushal Hegde",
+      "replacement": "Alex Morgan 5"
+    },
+    {
+      "category": "full_name",
+      "original": "Rakhi Girija Shetty",
+      "replacement": "Alex Morgan 6"
+    },
+    {
+      "category": "full_name",
+      "original": "Dinesh Hirachand Munot",
+      "replacement": "Alex Morgan 13"
+    },
+    {
+      "category": "full_name",
+      "original": "Ajay Shriram Patil",
+      "replacement": "Alex Morgan 14"
+    },
+    {
+      "category": "company_name",
+      "original": "Waterloo Motors Private Limited",
+      "replacement": "Example Industries 22"
+    },
+    {
+      "category": "company_name",
+      "original": "KSH Project Management Services Private Limited",
+      "replacement": "Example Industries 23"
+    },
+    {
+      "category": "company_name",
+      "original": "KSH Infra Park 5 Private Limited",
+      "replacement": "Example Industries 24"
+    },
+    {
+      "category": "company_name",
+      "original": "KSH Infra Park VI Private Limited",
+      "replacement": "Example Industries 25"
+    },
+    {
+      "category": "company_name",
+      "original": "KSH Distriparks Private Limited",
+      "replacement": "Example Industries 26"
+    },
+    {
+      "category": "company_name",
+      "original": "KSH Integrated Logistics Private Limited",
+      "replacement": "Example Industries 27"
+    },
+    {
+      "category": "company_name",
+      "original": "Kushal Motors and Electricals Private Limited",
+      "replacement": "Example Industries 28"
+    },
+    {
+      "category": "company_name",
+      "original": "Waterloo Industrial Park I Private Limited",
+      "replacement": "Example Industries 29"
+    },
+    {
+      "category": "company_name",
+      "original": "Waterloo Industrial Park II Private Limited",
+      "replacement": "Example Industries 30"
+    },
+    {
+      "category": "company_name",
+      "original": "Waterloo Industrial Park III Private Limited",
+      "replacement": "Example Industries 31"
+    },
+    {
+      "category": "company_name",
+      "original": "Waterloo Industrial Park IV Private Limited",
+      "replacement": "Example Industries 32"
+    },
+    {
+      "category": "company_name",
+      "original": "Waterloo Industrial Park V Private Limited",
+      "replacement": "Example Industries 33"
+    },
+    {
+      "category": "company_name",
+      "original": "Waterloo Industrial Park VI Private Limited",
+      "replacement": "Example Industries 11"
+    },
+    {
+      "category": "company_name",
+      "original": "Waterloo Industrial Park VIII Private Limited",
+      "replacement": "Example Industries 34"
+    },
+    {
+      "category": "company_name",
+      "original": "Waterloo Industrial Park IX Private Limited",
+      "replacement": "Example Industries 35"
+    },
+    {
+      "category": "company_name",
+      "original": "Waterloo Industrial Park IX B Private Limited",
+      "replacement": "Example Industries 36"
+    },
+    {
+      "category": "company_name",
+      "original": "Waterloo Industrial Park IX A Private Limited",
+      "replacement": "Example Industries 37"
+    },
+    {
+      "category": "company_name",
+      "original": "KSH Infra Park IV Private Limited",
+      "replacement": "Example Industries 38"
+    },
+    {
+      "category": "full_name",
+      "original": "Kushal Subbayya Hegde",
+      "replacement": "Alex Morgan 2"
+    },
+    {
+      "category": "full_name",
+      "original": "Pushpa Hegde",
+      "replacement": "Alex Morgan 15"
+    },
+    {
+      "category": "company_name",
+      "original": "KSH International Limited",
+      "replacement": "Example Industries 1"
+    },
+    {
+      "category": "address",
+      "original": "Pune – 410 501",
+      "replacement": "105 Example Road, Pune, Maharashtra 411005, India"
+    },
+    {
+      "category": "company_name",
+      "original": "KSH International Limited",
+      "replacement": "Example Industries 1"
+    },
+    {
+      "category": "address",
+      "original": "Pune 411 045 Maharashtra, India",
+      "replacement": "106 Example Road, Pune, Maharashtra 411006, India"
+    },
+    {
+      "category": "address",
+      "original": "Block A 1st and 2nd floor Near Akurdi Railway Station Akurdi, Pune – 411 044 Maharashtra, India",
+      "replacement": "107 Example Road, Pune, Maharashtra 411007, India"
+    },
+    {
+      "category": "full_name",
+      "original": "Sarthak Malvadkar",
+      "replacement": "Alex Morgan 1"
+    },
+    {
+      "category": "address",
+      "original": "Taluka Khed, District Pune – 410 501",
+      "replacement": "108 Example Road, Pune, Maharashtra 411008, India"
+    },
+    {
+      "category": "phone",
+      "original": "+ 91 20 45053237",
+      "replacement": "+91 90000 00002"
+    },
+    {
+      "category": "email",
+      "original": "Sarthak.malvadkar@kshinterantional.com",
+      "replacement": "alex.morgan2@example.com"
+    },
+    {
+      "category": "company_name",
+      "original": "Nuvama Wealth Management Limited",
+      "replacement": "Example Industries 39"
+    },
+    {
+      "category": "address",
+      "original": "Bandra East, Mumbai – 400 051 Maharashtra, India",
+      "replacement": "109 Example Road, Pune, Maharashtra 411009, India"
+    },
+    {
+      "category": "phone",
+      "original": "+91 22 40094400",
+      "replacement": "+91 90000 00003"
+    },
+    {
+      "category": "email",
+      "original": "ksh.ipo@nuvama.com",
+      "replacement": "alex.morgan3@example.com"
+    },
+    {
+      "category": "company_name",
+      "original": "nuvama",
+      "replacement": "Example Industries 40"
+    },
+    {
+      "category": "email",
+      "original": "customerservice.mb@nuvama.com",
+      "replacement": "alex.morgan4@example.com"
+    },
+    {
+      "category": "full_name",
+      "original": "Lokesh Shah",
+      "replacement": "Alex Morgan 16"
+    },
+    {
+      "category": "full_name",
+      "original": "Soumavo Sarkar",
+      "replacement": "Alex Morgan 17"
+    },
+    {
+      "category": "company_name",
+      "original": "ICICI Securities Limited",
+      "replacement": "Example Industries 41"
+    },
+    {
+      "category": "address",
+      "original": "Marg Prabhadevi, Mumbai – 400 025 Maharashtra, India",
+      "replacement": "110 Example Road, Pune, Maharashtra 411010, India"
+    },
+    {
+      "category": "phone",
+      "original": "+91 22 6807 7100",
+      "replacement": "+91 90000 00004"
+    },
+    {
+      "category": "email",
+      "original": "ksh@icicisecurities.com",
+      "replacement": "alex.morgan5@example.com"
+    },
+    {
+      "category": "email",
+      "original": "customercare@icicisecurities.com",
+      "replacement": "alex.morgan6@example.com"
+    },
+    {
+      "category": "full_name",
+      "original": "Kishan Rastogi",
+      "replacement": "Alex Morgan 18"
+    },
+    {
+      "category": "full_name",
+      "original": "Abhijit Diwan",
+      "replacement": "Alex Morgan 19"
+    },
+    {
+      "category": "company_name",
+      "original": "Nuvama Wealth Management Limited",
+      "replacement": "Example Industries 39"
+    },
+    {
+      "category": "address",
+      "original": "Complex, Bandra East Mumbai 400 051",
+      "replacement": "111 Example Road, Pune, Maharashtra 411011, India"
+    },
+    {
+      "category": "phone",
+      "original": "+ 91 22 4009 4400",
+      "replacement": "+91 90000 00005"
+    },
+    {
+      "category": "email",
+      "original": "ksh.ipo@nuvama.com",
+      "replacement": "alex.morgan3@example.com"
+    },
+    {
+      "category": "email",
+      "original": "prakash.boricha@nuvama.com",
+      "replacement": "alex.morgan7@example.com"
+    },
+    {
+      "category": "email",
+      "original": "sheetal.parab@nuvama.com",
+      "replacement": "alex.morgan8@example.com"
+    },
+    {
+      "category": "company_name",
+      "original": "nuvama",
+      "replacement": "Example Industries 40"
+    },
+    {
+      "category": "full_name",
+      "original": "Prakash Boricha",
+      "replacement": "Alex Morgan 20"
+    },
+    {
+      "category": "company_name",
+      "original": "ICICI Securities Limited",
+      "replacement": "Example Industries 41"
+    },
+    {
+      "category": "address",
+      "original": "Marg Prabhadevi, Mumbai – 400 025 Maharashtra, India",
+      "replacement": "110 Example Road, Pune, Maharashtra 411010, India"
+    },
+    {
+      "category": "phone",
+      "original": "+91 22 6807 7100",
+      "replacement": "+91 90000 00004"
+    },
+    {
+      "category": "email",
+      "original": "ksh@icicisecurities.com",
+      "replacement": "alex.morgan5@example.com"
+    },
+    {
+      "category": "email",
+      "original": "customercare@icicisecurities.com",
+      "replacement": "alex.morgan6@example.com"
+    },
+    {
+      "category": "full_name",
+      "original": "Kishan Rastogi",
+      "replacement": "Alex Morgan 18"
+    },
+    {
+      "category": "full_name",
+      "original": "Abhijit Diwan",
+      "replacement": "Alex Morgan 19"
+    },
+    {
+      "category": "address",
+      "original": "Marg, Lower Parel (West) Mumbai – 400 013",
+      "replacement": "112 Example Road, Pune, Maharashtra 411012, India"
+    },
+    {
+      "category": "email",
+      "original": "ipo@trilegal.com",
+      "replacement": "alex.morgan9@example.com"
+    },
+    {
+      "category": "phone",
+      "original": "+91 22 4079 1000",
+      "replacement": "+91 90000 00006"
+    },
+    {
+      "category": "company_name",
+      "original": "MUFG Intime India Private Limited",
+      "replacement": "Example Industries 42"
+    },
+    {
+      "category": "company_name",
+      "original": "Link Intime India Private Limited",
+      "replacement": "Example Industries 43"
+    },
+    {
+      "category": "address",
+      "original": "1st Floor, L B S Marg, Vikhroli (West) Mumbai 400083, (Maharashtra), India ",
+      "replacement": "113 Example Road, Pune, Maharashtra 411013, India"
+    },
+    {
+      "category": "email",
+      "original": "kshinternational.ipo@in.mpms.mufg.com",
+      "replacement": "alex.morgan10@example.com"
+    },
+    {
+      "category": "email",
+      "original": "kshinternational.ipo@in.mpms.mufg.com",
+      "replacement": "alex.morgan10@example.com"
+    },
+    {
+      "category": "full_name",
+      "original": "Shanti Gopalkrishnan",
+      "replacement": "Alex Morgan 21"
+    },
+    {
+      "category": "company_name",
+      "original": "HDFC Bank Limited",
+      "replacement": "Example Industries 44"
+    },
+    {
+      "category": "company_name",
+      "original": "HDFC Bank Limited",
+      "replacement": "Example Industries 44"
+    },
+    {
+      "category": "address",
+      "original": "Next to Kanjurmarg Railway Station, Kanjurmarg (East) Mumbai – 400042, Maharashtra, India",
+      "replacement": "114 Example Road, Pune, Maharashtra 411014, India"
+    },
+    {
+      "category": "phone",
+      "original": "+91 22 30752929",
+      "replacement": "+91 90000 00007"
+    },
+    {
+      "category": "phone",
+      "original": "+91 22 30752928",
+      "replacement": "+91 90000 00008"
+    },
+    {
+      "category": "phone",
+      "original": "+91 22 30752914",
+      "replacement": "+91 90000 00009"
+    },
+    {
+      "category": "email",
+      "original": "siddharth.jadhav@hdfcbank.com",
+      "replacement": "alex.morgan11@example.com"
+    },
+    {
+      "category": "email",
+      "original": "sachin.gawade@hdfcbank.com",
+      "replacement": "alex.morgan12@example.com"
+    },
+    {
+      "category": "email",
+      "original": "eric.bacha@hdfcbank.com",
+      "replacement": "alex.morgan13@example.com"
+    },
+    {
+      "category": "email",
+      "original": "tushar.gavankar@hdfcbank.com",
+      "replacement": "alex.morgan14@example.com"
+    },
+    {
+      "category": "email",
+      "original": "pravin.teli2@hdfcbank.com",
+      "replacement": "alex.morgan15@example.com"
+    },
+    {
+      "category": "full_name",
+      "original": "Eric Bacha",
+      "replacement": "Alex Morgan 22"
+    },
+    {
+      "category": "full_name",
+      "original": "Sachin Gawade",
+      "replacement": "Alex Morgan 23"
+    },
+    {
+      "category": "full_name",
+      "original": "Pravin Teli",
+      "replacement": "Alex Morgan 24"
+    },
+    {
+      "category": "full_name",
+      "original": "Siddharth Jadhav",
+      "replacement": "Alex Morgan 25"
+    },
+    {
+      "category": "full_name",
+      "original": "Tushar Gavankar",
+      "replacement": "Alex Morgan 26"
+    },
+    {
+      "category": "company_name",
+      "original": "ICICI Bank Limited",
+      "replacement": "Example Industries 45"
+    },
+    {
+      "category": "address",
+      "original": "163, 5th Floor, H.T.Parekh Marg Backbay Reclamation Churchgate, Mumbai – 400020 ",
+      "replacement": "115 Example Road, Pune, Maharashtra 411015, India"
+    },
+    {
+      "category": "phone",
+      "original": "022-68052182",
+      "replacement": "+91 90000 00010"
+    },
+    {
+      "category": "email",
+      "original": "Ipocmg@icicibank.com",
+      "replacement": "alex.morgan16@example.com"
+    },
+    {
+      "category": "full_name",
+      "original": "Varun Badai",
+      "replacement": "Alex Morgan 27"
+    },
+    {
+      "category": "company_name",
+      "original": "HDFC Bank Limited",
+      "replacement": "Example Industries 44"
+    },
+    {
+      "category": "company_name",
+      "original": "HDFC Bank Limited",
+      "replacement": "Example Industries 44"
+    },
+    {
+      "category": "address",
+      "original": "Next to Kanjurmarg Railway Station, Kanjurmarg (East) Mumbai – 400042, Maharashtra, India",
+      "replacement": "114 Example Road, Pune, Maharashtra 411014, India"
+    },
+    {
+      "category": "phone",
+      "original": "+91 22 30752929",
+      "replacement": "+91 90000 00007"
+    },
+    {
+      "category": "phone",
+      "original": "+91 22 30752928",
+      "replacement": "+91 90000 00008"
+    },
+    {
+      "category": "phone",
+      "original": "+91 22 30752914",
+      "replacement": "+91 90000 00009"
+    },
+    {
+      "category": "email",
+      "original": "siddharth.jadhav@hdfcbank.com",
+      "replacement": "alex.morgan11@example.com"
+    },
+    {
+      "category": "email",
+      "original": "sachin.gawade@hdfcbank.com",
+      "replacement": "alex.morgan12@example.com"
+    },
+    {
+      "category": "email",
+      "original": "eric.bacha@hdfcbank.com",
+      "replacement": "alex.morgan13@example.com"
+    },
+    {
+      "category": "email",
+      "original": "tushar.gavankar@hdfcbank.com",
+      "replacement": "alex.morgan14@example.com"
+    },
+    {
+      "category": "email",
+      "original": "pravin.teli2@hdfcbank.com",
+      "replacement": "alex.morgan15@example.com"
+    },
+    {
+      "category": "full_name",
+      "original": "Eric Bacha",
+      "replacement": "Alex Morgan 22"
+    },
+    {
+      "category": "full_name",
+      "original": "Sachin Gawade",
+      "replacement": "Alex Morgan 23"
+    },
+    {
+      "category": "full_name",
+      "original": "Pravin Teli",
+      "replacement": "Alex Morgan 24"
+    },
+    {
+      "category": "full_name",
+      "original": "Siddharth Jadhav",
+      "replacement": "Alex Morgan 25"
+    },
+    {
+      "category": "full_name",
+      "original": "Tushar Gavankar",
+      "replacement": "Alex Morgan 26"
+    },
+    {
+      "category": "company_name",
+      "original": "ICICI Bank Limited",
+      "replacement": "Example Industries 45"
+    },
+    {
+      "category": "address",
+      "original": "163, 5th Floor, H.T.Parekh Marg Backbay Reclamation Churchgate, Mumbai – 400020 ",
+      "replacement": "115 Example Road, Pune, Maharashtra 411015, India"
+    },
+    {
+      "category": "phone",
+      "original": "022-68052182",
+      "replacement": "+91 90000 00010"
+    },
+    {
+      "category": "email",
+      "original": "Ipocmg@icicibank.com",
+      "replacement": "alex.morgan16@example.com"
+    },
+    {
+      "category": "full_name",
+      "original": "Varun Badai",
+      "replacement": "Alex Morgan 27"
+    },
+    {
+      "category": "company_name",
+      "original": "HDFC Bank Limited",
+      "replacement": "Example Industries 44"
+    },
+    {
+      "category": "company_name",
+      "original": "HDFC Bank Limited",
+      "replacement": "Example Industries 44"
+    },
+    {
+      "category": "address",
+      "original": "Next to Kanjurmarg Railway Station, Kanjurmarg (East) Mumbai – 400042, Maharashtra, India",
+      "replacement": "114 Example Road, Pune, Maharashtra 411014, India"
+    },
+    {
+      "category": "phone",
+      "original": "+91 22 30752929",
+      "replacement": "+91 90000 00007"
+    },
+    {
+      "category": "phone",
+      "original": "+91 22 30752928",
+      "replacement": "+91 90000 00008"
+    },
+    {
+      "category": "phone",
+      "original": "+91 22 30752914",
+      "replacement": "+91 90000 00009"
+    },
+    {
+      "category": "email",
+      "original": "siddharth.jadhav@hdfcbank.com",
+      "replacement": "alex.morgan11@example.com"
+    },
+    {
+      "category": "email",
+      "original": "sachin.gawade@hdfcbank.com",
+      "replacement": "alex.morgan12@example.com"
+    },
+    {
+      "category": "email",
+      "original": "eric.bacha@hdfcbank.com",
+      "replacement": "alex.morgan13@example.com"
+    },
+    {
+      "category": "email",
+      "original": "tushar.gavankar@hdfcbank.com",
+      "replacement": "alex.morgan14@example.com"
+    },
+    {
+      "category": "email",
+      "original": "pravin.teli2@hdfcbank.com",
+      "replacement": "alex.morgan15@example.com"
+    },
+    {
+      "category": "full_name",
+      "original": "Eric Bacha",
+      "replacement": "Alex Morgan 22"
+    },
+    {
+      "category": "full_name",
+      "original": "Sachin Gawade",
+      "replacement": "Alex Morgan 23"
+    },
+    {
+      "category": "full_name",
+      "original": "Pravin Teli",
+      "replacement": "Alex Morgan 24"
+    },
+    {
+      "category": "full_name",
+      "original": "Siddharth Jadhav",
+      "replacement": "Alex Morgan 25"
+    },
+    {
+      "category": "full_name",
+      "original": "Tushar Gavankar",
+      "replacement": "Alex Morgan 26"
+    },
+    {
+      "category": "full_name",
+      "original": "Lalit Muljibhai Sarvaiya",
+      "replacement": "Alex Morgan 28"
+    },
+    {
+      "category": "address",
+      "original": "Pune – 411 038",
+      "replacement": "116 Example Road, Pune, Maharashtra 411016, India"
+    },
+    {
+      "category": "email",
+      "original": "parag.pansare@kirtanepandit.com",
+      "replacement": "alex.morgan17@example.com"
+    },
+    {
+      "category": "phone",
+      "original": "+ 91 (20) 6729 5100",
+      "replacement": "+91 90000 00011"
+    },
+    {
+      "category": "company_name",
+      "original": "Citibank N.A.",
+      "replacement": "Example Industries 46"
+    },
+    {
+      "category": "address",
+      "original": "Park, Pune – 411 001 Maharashtra, India",
+      "replacement": "117 Example Road, Pune, Maharashtra 411017, India"
+    },
+    {
+      "category": "phone",
+      "original": "+91 20 6606 4494",
+      "replacement": "+91 90000 00012"
+    },
+    {
+      "category": "full_name",
+      "original": "Hitesh Ramani",
+      "replacement": "Alex Morgan 29"
+    },
+    {
+      "category": "email",
+      "original": "hitesh.ramani@citi.com",
+      "replacement": "alex.morgan18@example.com"
+    },
+    {
+      "category": "company_name",
+      "original": "Export-Import Bank of India",
+      "replacement": "Example Industries 47"
+    },
+    {
+      "category": "address",
+      "original": "road Shivaji Nagar, Pune – 411 004 Maharashtra, India",
+      "replacement": "118 Example Road, Pune, Maharashtra 411018, India"
+    },
+    {
+      "category": "phone",
+      "original": "+91 20 2640 3100",
+      "replacement": "+91 90000 00013"
+    },
+    {
+      "category": "full_name",
+      "original": "Chitra Raste",
+      "replacement": "Alex Morgan 30"
+    },
+    {
+      "category": "email",
+      "original": "pro@eximbankindia.in",
+      "replacement": "alex.morgan19@example.com"
+    },
+    {
+      "category": "company_name",
+      "original": "IndusInd Bank Limited",
+      "replacement": "Example Industries 48"
+    },
+    {
+      "category": "address",
+      "original": "Pune – 411 001",
+      "replacement": "119 Example Road, Pune, Maharashtra 411019, India"
+    },
+    {
+      "category": "phone",
+      "original": "+91-20-26234000",
+      "replacement": "+91 90000 00014"
+    },
+    {
+      "category": "full_name",
+      "original": "Sharmila Joshi",
+      "replacement": "Alex Morgan 31"
+    },
+    {
+      "category": "email",
+      "original": "sharmila.joshi@indusind.com",
+      "replacement": "alex.morgan20@example.com"
+    },
+    {
+      "category": "company_name",
+      "original": "ICICI Bank Limited",
+      "replacement": "Example Industries 45"
+    },
+    {
+      "category": "company_name",
+      "original": "ICICI Bank",
+      "replacement": "Example Industries 49"
+    },
+    {
+      "category": "address",
+      "original": "Road, Pune – 411 001 Maharashtra, India",
+      "replacement": "120 Example Road, Pune, Maharashtra 411020, India"
+    },
+    {
+      "category": "phone",
+      "original": "+ 91 8879770456",
+      "replacement": "+91 90000 00015"
+    },
+    {
+      "category": "full_name",
+      "original": "Cherag Gyara",
+      "replacement": "Alex Morgan 32"
+    },
+    {
+      "category": "email",
+      "original": "cherag.gyara@icicibank.com",
+      "replacement": "alex.morgan21@example.com"
+    },
+    {
+      "category": "company_name",
+      "original": "HDFC Bank Limited",
+      "replacement": "Example Industries 44"
+    },
+    {
+      "category": "address",
+      "original": "Pune – 411 001",
+      "replacement": "119 Example Road, Pune, Maharashtra 411019, India"
+    },
+    {
+      "category": "phone",
+      "original": "+91 20 6769 4648",
+      "replacement": "+91 90000 00016"
+    },
+    {
+      "category": "full_name",
+      "original": "Manisha Shukla",
+      "replacement": "Alex Morgan 33"
+    },
+    {
+      "category": "email",
+      "original": "manisha.shukla@hdfcbank.com",
+      "replacement": "alex.morgan22@example.com"
+    },
+    {
+      "category": "company_name",
+      "original": "State Bank of India",
+      "replacement": "Example Industries 50"
+    },
+    {
+      "category": "address",
+      "original": "Pune – 411 003",
+      "replacement": "121 Example Road, Pune, Maharashtra 411021, India"
+    },
+    {
+      "category": "phone",
+      "original": "+91 20 2561 8211",
+      "replacement": "+91 90000 00017"
+    },
+    {
+      "category": "full_name",
+      "original": "Tushar Wakhele",
+      "replacement": "Alex Morgan 34"
+    },
+    {
+      "category": "email",
+      "original": "rm6.ifbpune@sbi.co.in",
+      "replacement": "alex.morgan23@example.com"
+    },
+    {
+      "category": "company_name",
+      "original": "The Federal Bank Limited",
+      "replacement": "Example Industries 51"
+    },
+    {
+      "category": "full_name",
+      "original": "Ashish Mathew Pulloor",
+      "replacement": "Alex Morgan 35"
+    },
+    {
+      "category": "email",
+      "original": "ashishmp@federalbank.co.in",
+      "replacement": "alex.morgan24@example.com"
+    },
+    {
+      "category": "company_name",
+      "original": "Bajaj Finance Limited",
+      "replacement": "Example Industries 52"
+    },
+    {
+      "category": "phone",
+      "original": "+91 20 7157 6403",
+      "replacement": "+91 90000 00018"
+    },
+    {
+      "category": "full_name",
+      "original": "Anand Soni",
+      "replacement": "Alex Morgan 36"
+    },
+    {
+      "category": "email",
+      "original": "anand.soni@bajajfinserv.in",
+      "replacement": "alex.morgan25@example.com"
+    },
+    {
+      "category": "company_name",
+      "original": "CARE Ratings Limited",
+      "replacement": "Example Industries 21"
+    },
+    {
+      "category": "company_name",
+      "original": "Securities and Exchange Board of India",
+      "replacement": "Example Industries 53"
+    },
+    {
+      "category": "address",
+      "original": "Complex, Bandra (E) Mumbai – 400 051, Maharashtra, India",
+      "replacement": "122 Example Road, Pune, Maharashtra 411022, India"
+    },
+    {
+      "category": "address",
+      "original": "11/3, 11/4 and 11/5 Village Birdewadi Chakan Taluka - Khed Pune – 410 501",
+      "replacement": "123 Example Road, Pune, Maharashtra 411023, India"
+    },
+    {
+      "category": "address",
+      "original": "201, Tower 2, Montreal Business Centre, Off Pallod Farms, Baner Pune – 411 045",
+      "replacement": "124 Example Road, Pune, Maharashtra 411024, India"
+    },
+    {
+      "category": "full_name",
+      "original": "Sarthak Malvadkar",
+      "replacement": "Alex Morgan 1"
+    },
+    {
+      "category": "email",
+      "original": "cs.connect@kshinternational.com",
+      "replacement": "alex.morgan1@example.com"
+    },
+    {
+      "category": "phone",
+      "original": "+ 91 20 45053237",
+      "replacement": "+91 90000 00002"
+    },
+    {
+      "category": "email",
+      "original": "alex.morgan1@example.com",
+      "replacement": "alex.morgan26@example.com"
+    },
+    {
+      "category": "full_name",
+      "original": "KUSHAL SUBBAYYA HEGDE",
+      "replacement": "Alex Morgan 2"
+    },
+    {
+      "category": "full_name",
+      "original": "PUSHPA KUSHAL HEGDE",
+      "replacement": "Alex Morgan 3"
+    },
+    {
+      "category": "full_name",
+      "original": "RAJESH KUSHAL HEGDE",
+      "replacement": "Alex Morgan 4"
+    },
+    {
+      "category": "full_name",
+      "original": "ROHIT KUSHAL HEGDE",
+      "replacement": "Alex Morgan 5"
+    },
+    {
+      "category": "full_name",
+      "original": "RAKHI GIRIJA SHETTY",
+      "replacement": "Alex Morgan 6"
+    },
+    {
+      "category": "company_name",
+      "original": "DHAULAGIRI FAMILY TRUST",
+      "replacement": "Example Industries 5"
+    },
+    {
+      "category": "company_name",
+      "original": "EVEREST FAMILY TRUST",
+      "replacement": "Example Industries 6"
+    },
+    {
+      "category": "company_name",
+      "original": "MAKALU FAMILY TRUST",
+      "replacement": "Example Industries 7"
+    },
+    {
+      "category": "company_name",
+      "original": "BROAD FAMILY TRUST",
+      "replacement": "Example Industries 8"
+    },
+    {
+      "category": "company_name",
+      "original": "ANNAPURNA FAMILY TRUST",
+      "replacement": "Example Industries 9"
+    },
+    {
+      "category": "company_name",
+      "original": "KANCHENJUNGA FAMILY TRUST",
+      "replacement": "Example Industries 10"
+    },
+    {
+      "category": "company_name",
+      "original": "WATERLOO INDUSTRIAL PARK VI PRIVATE LIMITED",
+      "replacement": "Example Industries 11"
+    },
+    {
+      "category": "company_name",
+      "original": "Securities and Exchange Board of India",
+      "replacement": "Example Industries 53"
+    },
+    {
+      "category": "full_name",
+      "original": "Kushal Subbayya Hegde",
+      "replacement": "Alex Morgan 2"
+    },
+    {
+      "category": "full_name",
+      "original": "Pushpa Kushal Hegde",
+      "replacement": "Alex Morgan 3"
+    },
+    {
+      "category": "full_name",
+      "original": "Rajesh Kushal Hegde",
+      "replacement": "Alex Morgan 4"
+    },
+    {
+      "category": "full_name",
+      "original": "Rohit Kushal Hegde",
+      "replacement": "Alex Morgan 5"
+    },
+    {
+      "category": "company_name",
+      "original": "Kirtane & Pandit LLP",
+      "replacement": "Example Industries 12"
+    },
+    {
+      "category": "company_name",
+      "original": "BSE Limited",
+      "replacement": "Example Industries 54"
+    },
+    {
+      "category": "company_name",
+      "original": "National Stock Exchange of India Limited",
+      "replacement": "Example Industries 55"
+    },
+    {
+      "category": "company_name",
+      "original": "Nuvama",
+      "replacement": "Example Industries 40"
+    },
+    {
+      "category": "full_name",
+      "original": "Lokesh Shah",
+      "replacement": "Alex Morgan 16"
+    },
+    {
+      "category": "full_name",
+      "original": "Soumavo Sarkar",
+      "replacement": "Alex Morgan 17"
+    },
+    {
+      "category": "email",
+      "original": "ksh.ipo@nuvama.com",
+      "replacement": "alex.morgan3@example.com"
+    },
+    {
+      "category": "phone",
+      "original": "+91 22 4009 4400",
+      "replacement": "+91 90000 00019"
+    },
+    {
+      "category": "email",
+      "original": "alex.morgan3@example.com",
+      "replacement": "alex.morgan27@example.com"
+    },
+    {
+      "category": "full_name",
+      "original": "Kishan Rastogi",
+      "replacement": "Alex Morgan 18"
+    },
+    {
+      "category": "full_name",
+      "original": "Abhijit Diwan",
+      "replacement": "Alex Morgan 19"
+    },
+    {
+      "category": "email",
+      "original": "ksh@icicisecurities.com",
+      "replacement": "alex.morgan5@example.com"
+    },
+    {
+      "category": "phone",
+      "original": "+91 22 6807 7100",
+      "replacement": "+91 90000 00004"
+    },
+    {
+      "category": "email",
+      "original": "alex.morgan5@example.com",
+      "replacement": "alex.morgan28@example.com"
+    },
+    {
+      "category": "company_name",
+      "original": "MUFG Intime India Private Limited",
+      "replacement": "Example Industries 42"
+    },
+    {
+      "category": "company_name",
+      "original": "Link Intime India Private Limited",
+      "replacement": "Example Industries 43"
+    },
+    {
+      "category": "full_name",
+      "original": "Shanti Gopalkrishnan",
+      "replacement": "Alex Morgan 21"
+    },
+    {
+      "category": "email",
+      "original": "kshinternational.ipo@in.mpms.mufg.com",
+      "replacement": "alex.morgan10@example.com"
+    },
+    {
+      "category": "email",
+      "original": "alex.morgan10@example.com",
+      "replacement": "alex.morgan29@example.com"
+    },
+    {
+      "category": "email",
+      "original": "alex.morgan29@example.com",
+      "replacement": "alex.morgan30@example.com"
+    },
+    {
+      "category": "email",
+      "original": "alex.morgan30@example.com",
+      "replacement": "alex.morgan31@example.com"
+    },
+    {
+      "category": "email",
+      "original": "alex.morgan31@example.com",
+      "replacement": "alex.morgan32@example.com"
+    },
+    {
+      "category": "email",
+      "original": "alex.morgan32@example.com",
+      "replacement": "alex.morgan33@example.com"
+    },
+    {
+      "category": "full_name",
+      "original": "KUSHAL SUBBAYYA HEGDE",
+      "replacement": "Alex Morgan 2"
+    },
+    {
+      "category": "full_name",
+      "original": "PUSHPA KUSHAL HEGDE",
+      "replacement": "Alex Morgan 3"
+    },
+    {
+      "category": "full_name",
+      "original": "RAJESH KUSHAL HEGDE",
+      "replacement": "Alex Morgan 4"
+    },
+    {
+      "category": "full_name",
+      "original": "ROHIT KUSHAL HEGDE",
+      "replacement": "Alex Morgan 5"
+    },
+    {
+      "category": "full_name",
+      "original": "RAKHI GIRIJA SHETTY",
+      "replacement": "Alex Morgan 6"
+    },
+    {
+      "category": "company_name",
+      "original": "DHAULAGIRI FAMILY TRUST",
+      "replacement": "Example Industries 5"
+    },
+    {
+      "category": "company_name",
+      "original": "MAKALU FAMILY TRUST",
+      "replacement": "Example Industries 7"
+    },
+    {
+      "category": "company_name",
+      "original": "BROAD FAMILY TRUST",
+      "replacement": "Example Industries 8"
+    },
+    {
+      "category": "company_name",
+      "original": "ANNAPURNA FAMILY TRUST",
+      "replacement": "Example Industries 9"
+    },
+    {
+      "category": "company_name",
+      "original": "KANCHENJUNGA FAMILY TRUST",
+      "replacement": "Example Industries 10"
+    },
+    {
+      "category": "company_name",
+      "original": "WATERLOO INDUSTRIAL PARK VI PRIVATE LIMITED",
+      "replacement": "Example Industries 11"
+    },
+    {
+      "category": "company_name",
+      "original": "KSH INTERNATIONAL LIMITED",
+      "replacement": "Example Industries 1"
+    },
+    {
+      "category": "full_name",
+      "original": "KUSHAL SUBBAYYA HEGDE",
+      "replacement": "Alex Morgan 2"
+    },
+    {
+      "category": "full_name",
+      "original": "PUSHPA KUSHAL HEGDE",
+      "replacement": "Alex Morgan 3"
+    },
+    {
+      "category": "full_name",
+      "original": "RAJESH KUSHAL HEGDE",
+      "replacement": "Alex Morgan 4"
+    },
+    {
+      "category": "full_name",
+      "original": "ROHIT KUSHAL HEGDE",
+      "replacement": "Alex Morgan 5"
+    },
+    {
+      "category": "company_name",
+      "original": "Nuvama Wealth Management Limited",
+      "replacement": "Example Industries 39"
+    },
+    {
+      "category": "address",
+      "original": "801 - 804, Wing A, Building No 3, Inspire BKC, G Block, Bandra Kurla Complex, Bandra East, Mumbai 400051, Maharashtra, India",
+      "replacement": "125 Example Road, Pune, Maharashtra 411025, India"
+    },
+    {
+      "category": "phone",
+      "original": "+91 22 40094400",
+      "replacement": "+91 90000 00003"
+    },
+    {
+      "category": "email",
+      "original": "ksh.ipo@nuvama.com",
+      "replacement": "alex.morgan3@example.com"
+    },
+    {
+      "category": "company_name",
+      "original": "nuvama",
+      "replacement": "Example Industries 40"
+    },
+    {
+      "category": "email",
+      "original": "customerservice.mb@nuvama.com",
+      "replacement": "alex.morgan4@example.com"
+    },
+    {
+      "category": "full_name",
+      "original": "Lokesh Shah",
+      "replacement": "Alex Morgan 16"
+    },
+    {
+      "category": "full_name",
+      "original": "Soumavo Sarkar",
+      "replacement": "Alex Morgan 17"
+    },
+    {
+      "category": "address",
+      "original": "125 Example Road, Pune, Maharashtra 411025, India",
+      "replacement": "126 Example Road, Pune, Maharashtra 411026, India"
+    },
+    {
+      "category": "email",
+      "original": "alex.morgan3@example.com",
+      "replacement": "alex.morgan27@example.com"
+    },
+    {
+      "category": "email",
+      "original": "alex.morgan4@example.com",
+      "replacement": "alex.morgan34@example.com"
+    },
+    {
+      "category": "company_name",
+      "original": "ICICI Securities Limited",
+      "replacement": "Example Industries 41"
+    },
+    {
+      "category": "address",
+      "original": "Marg, Prabhadevi, Mumbai 400025, Maharashtra, India",
+      "replacement": "127 Example Road, Pune, Maharashtra 411027, India"
+    },
+    {
+      "category": "phone",
+      "original": "+91 22 6807 7100",
+      "replacement": "+91 90000 00004"
+    },
+    {
+      "category": "email",
+      "original": "ksh@icicisecurities.com",
+      "replacement": "alex.morgan5@example.com"
+    },
+    {
+      "category": "email",
+      "original": "customercare@icicisecurities.com",
+      "replacement": "alex.morgan6@example.com"
+    },
+    {
+      "category": "full_name",
+      "original": "Kishan Rastogi",
+      "replacement": "Alex Morgan 18"
+    },
+    {
+      "category": "full_name",
+      "original": "Abhijit Diwan",
+      "replacement": "Alex Morgan 19"
+    },
+    {
+      "category": "address",
+      "original": "127 Example Road, Pune, Maharashtra 411027, India",
+      "replacement": "128 Example Road, Pune, Maharashtra 411028, India"
+    },
+    {
+      "category": "email",
+      "original": "alex.morgan5@example.com",
+      "replacement": "alex.morgan28@example.com"
+    },
+    {
+      "category": "email",
+      "original": "alex.morgan6@example.com",
+      "replacement": "alex.morgan35@example.com"
+    },
+    {
+      "category": "address",
+      "original": "128 Example Road, Pune, Maharashtra 411028, India",
+      "replacement": "129 Example Road, Pune, Maharashtra 411029, India"
+    },
+    {
+      "category": "email",
+      "original": "alex.morgan28@example.com",
+      "replacement": "alex.morgan36@example.com"
+    },
+    {
+      "category": "email",
+      "original": "alex.morgan35@example.com",
+      "replacement": "alex.morgan37@example.com"
+    },
+    {
+      "category": "address",
+      "original": "129 Example Road, Pune, Maharashtra 411029, India",
+      "replacement": "130 Example Road, Pune, Maharashtra 411030, India"
+    },
+    {
+      "category": "email",
+      "original": "alex.morgan36@example.com",
+      "replacement": "alex.morgan38@example.com"
+    },
+    {
+      "category": "email",
+      "original": "alex.morgan37@example.com",
+      "replacement": "alex.morgan39@example.com"
+    },
+    {
+      "category": "company_name",
+      "original": "MUFG Intime India Private Limited",
+      "replacement": "Example Industries 42"
+    },
+    {
+      "category": "company_name",
+      "original": "Link Intime India Private Limited",
+      "replacement": "Example Industries 43"
+    },
+    {
+      "category": "address",
+      "original": "101, Embassy 247, 1st Floor, L B S Marg, Vikhroli (West), Mumbai 400083, (Maharashtra), India",
+      "replacement": "131 Example Road, Pune, Maharashtra 411031, India"
+    },
+    {
+      "category": "email",
+      "original": "kshinternational.ipo@in.mpms.mufg.com",
+      "replacement": "alex.morgan10@example.com"
+    },
+    {
+      "category": "email",
+      "original": "kshinternational.ipo@in.mpms.mufg.com",
+      "replacement": "alex.morgan10@example.com"
+    },
+    {
+      "category": "full_name",
+      "original": "Shanti Gopalkrishnan",
+      "replacement": "Alex Morgan 21"
+    },
+    {
+      "category": "address",
+      "original": "131 Example Road, Pune, Maharashtra 411031, India",
+      "replacement": "132 Example Road, Pune, Maharashtra 411032, India"
+    },
+    {
+      "category": "email",
+      "original": "alex.morgan10@example.com",
+      "replacement": "alex.morgan29@example.com"
+    },
+    {
+      "category": "email",
+      "original": "alex.morgan10@example.com",
+      "replacement": "alex.morgan29@example.com"
+    },
+    {
+      "category": "company_name",
+      "original": "KSH International Limited",
+      "replacement": "Example Industries 1"
+    },
+    {
+      "category": "address",
+      "original": "11/3, 11/4 and 11/5, Village Birdewadi, Chakan Taluka - Khed, Pune – 410 501, Maharashtra, India",
+      "replacement": "133 Example Road, Pune, Maharashtra 411033, India"
+    },
+    {
+      "category": "company_name",
+      "original": "Kirtane & Pandit LLP",
+      "replacement": "Example Industries 12"
+    },
+    {
+      "category": "company_name",
+      "original": "CARE Analytics and Advisory Private Limited",
+      "replacement": "Example Industries 4"
+    },
+    {
+      "category": "company_name",
+      "original": "CARE Analytics and Advisory Private Limited",
+      "replacement": "Example Industries 4"
+    },
+    {
+      "category": "full_name",
+      "original": "Kushal Subbayya Hegde",
+      "replacement": "Alex Morgan 2"
+    },
+    {
+      "category": "full_name",
+      "original": "Sandesh Bhagwat",
+      "replacement": "Alex Morgan 7"
+    },
+    {
+      "category": "full_name",
+      "original": "Amod Joshi",
+      "replacement": "Alex Morgan 8"
+    },
+    {
+      "category": "full_name",
+      "original": "Sarthak Malvadkar",
+      "replacement": "Alex Morgan 1"
+    },
+    {
+      "category": "address",
+      "original": "201, Tower 2, Montreal Business Centre, Off Pallod Farms, Baner, Pune – 411 045, Maharashtra, India",
+      "replacement": "134 Example Road, Pune, Maharashtra 411034, India"
+    },
+    {
+      "category": "company_name",
+      "original": "Waterloo Industrial Park VI Private Limited",
+      "replacement": "Example Industries 11"
+    },
+    {
+      "category": "company_name",
+      "original": "Waterloo Motors Private Limited",
+      "replacement": "Example Industries 22"
+    },
+    {
+      "category": "company_name",
+      "original": "KSH Project Management Services Private Limited",
+      "replacement": "Example Industries 23"
+    },
+    {
+      "category": "company_name",
+      "original": "KSH Infra Park 5 Private Limited",
+      "replacement": "Example Industries 24"
+    },
+    {
+      "category": "company_name",
+      "original": "KSH Infra Park VI Private Limited",
+      "replacement": "Example Industries 25"
+    },
+    {
+      "category": "company_name",
+      "original": "KSH Distriparks Private Limited",
+      "replacement": "Example Industries 26"
+    },
+    {
+      "category": "company_name",
+      "original": "KSH Integrated Logistics Private Limited",
+      "replacement": "Example Industries 27"
+    },
+    {
+      "category": "company_name",
+      "original": "Kushal Motors and Electricals Private Limited",
+      "replacement": "Example Industries 28"
+    },
+    {
+      "category": "company_name",
+      "original": "Waterloo Industrial Park I Private Limited",
+      "replacement": "Example Industries 29"
+    },
+    {
+      "category": "company_name",
+      "original": "Waterloo Industrial Park II Private Limited",
+      "replacement": "Example Industries 30"
+    },
+    {
+      "category": "company_name",
+      "original": "Waterloo Industrial Park III Private Limited",
+      "replacement": "Example Industries 31"
+    },
+    {
+      "category": "company_name",
+      "original": "Waterloo Industrial Park IV Private Limited",
+      "replacement": "Example Industries 32"
+    },
+    {
+      "category": "company_name",
+      "original": "Waterloo Industrial Park V Private Limited",
+      "replacement": "Example Industries 33"
+    },
+    {
+      "category": "company_name",
+      "original": "Waterloo Industrial Park VI Private Limited",
+      "replacement": "Example Industries 11"
+    },
+    {
+      "category": "company_name",
+      "original": "Waterloo Industrial Park VIII Private Limited",
+      "replacement": "Example Industries 34"
+    },
+    {
+      "category": "company_name",
+      "original": "Waterloo Industrial Park IX Private Limited",
+      "replacement": "Example Industries 35"
+    },
+    {
+      "category": "company_name",
+      "original": "Waterloo Industrial Park IX B Private Limited",
+      "replacement": "Example Industries 36"
+    },
+    {
+      "category": "company_name",
+      "original": "KSH Infra Park IV Private Limited",
+      "replacement": "Example Industries 38"
+    },
+    {
+      "category": "full_name",
+      "original": "Lalit Muljibhai Sarvaiya",
+      "replacement": "Alex Morgan 28"
+    },
+    {
+      "category": "company_name",
+      "original": "CARE Analytics and Advisory Private Limited",
+      "replacement": "Example Industries 4"
+    },
+    {
+      "category": "full_name",
+      "original": "Rohit Kushal Hegde",
+      "replacement": "Alex Morgan 5"
+    },
+    {
+      "category": "full_name",
+      "original": "Rajesh Kushal Hegde",
+      "replacement": "Alex Morgan 4"
+    },
+    {
+      "category": "full_name",
+      "original": "Kushal Subbayya Hegde",
+      "replacement": "Alex Morgan 2"
+    },
+    {
+      "category": "full_name",
+      "original": "Pushpa Kushal Hegde",
+      "replacement": "Alex Morgan 3"
+    },
+    {
+      "category": "company_name",
+      "original": "Broad Family Trust",
+      "replacement": "Example Industries 8"
+    },
+    {
+      "category": "company_name",
+      "original": "Dhaulagiri Family Trust",
+      "replacement": "Example Industries 5"
+    },
+    {
+      "category": "full_name",
+      "original": "Kushal Subbayya Hegde",
+      "replacement": "Alex Morgan 2"
+    },
+    {
+      "category": "full_name",
+      "original": "Pushpa Kushal Hegde",
+      "replacement": "Alex Morgan 3"
+    },
+    {
+      "category": "full_name",
+      "original": "Rajesh Kushal Hegde",
+      "replacement": "Alex Morgan 4"
+    },
+    {
+      "category": "full_name",
+      "original": "Rohit Kushal Hegde",
+      "replacement": "Alex Morgan 5"
+    },
+    {
+      "category": "full_name",
+      "original": "Rakhi Girija Shetty",
+      "replacement": "Alex Morgan 6"
+    },
+    {
+      "category": "company_name",
+      "original": "Dhaulagiri Family Trust",
+      "replacement": "Example Industries 5"
+    },
+    {
+      "category": "company_name",
+      "original": "Everest Family Trust",
+      "replacement": "Example Industries 6"
+    },
+    {
+      "category": "company_name",
+      "original": "Makalu Family Trust",
+      "replacement": "Example Industries 7"
+    },
+    {
+      "category": "company_name",
+      "original": "Annapurna Family Trust",
+      "replacement": "Example Industries 9"
+    },
+    {
+      "category": "company_name",
+      "original": "Kanchenjunga Family Trust",
+      "replacement": "Example Industries 10"
+    },
+    {
+      "category": "company_name",
+      "original": "Waterloo Industrial Park VI Private Limited",
+      "replacement": "Example Industries 11"
+    },
+    {
+      "category": "full_name",
+      "original": "Kushal Subbayya Hegde",
+      "replacement": "Alex Morgan 2"
+    },
+    {
+      "category": "full_name",
+      "original": "Pushpa Kushal Hegde",
+      "replacement": "Alex Morgan 3"
+    },
+    {
+      "category": "full_name",
+      "original": "Rajesh Kushal Hegde",
+      "replacement": "Alex Morgan 4"
+    },
+    {
+      "category": "full_name",
+      "original": "Rohit Kushal Hegde",
+      "replacement": "Alex Morgan 5"
+    },
+    {
+      "category": "company_name",
+      "original": "Dhaulagiri Family Trust",
+      "replacement": "Example Industries 5"
+    },
+    {
+      "category": "company_name",
+      "original": "Everest Family Trust",
+      "replacement": "Example Industries 6"
+    },
+    {
+      "category": "company_name",
+      "original": "Makalu Family Trust",
+      "replacement": "Example Industries 7"
+    },
+    {
+      "category": "company_name",
+      "original": "Broad Family Trust",
+      "replacement": "Example Industries 8"
+    },
+    {
+      "category": "company_name",
+      "original": "Annapurna Family Trust",
+      "replacement": "Example Industries 9"
+    },
+    {
+      "category": "company_name",
+      "original": "Kanchenjunga Family Trust",
+      "replacement": "Example Industries 10"
+    },
+    {
+      "category": "full_name",
+      "original": "Rajesh Kushal Hegde",
+      "replacement": "Alex Morgan 4"
+    },
+    {
+      "category": "company_name",
+      "original": "Everest Family Trust",
+      "replacement": "Example Industries 6"
+    },
+    {
+      "category": "full_name",
+      "original": "Rakhi Girija Shetty",
+      "replacement": "Alex Morgan 6"
+    },
+    {
+      "category": "company_name",
+      "original": "Annapurna Family Trust",
+      "replacement": "Example Industries 9"
+    },
+    {
+      "category": "address",
+      "original": "11/3, 11/4 and 11/5, Village Birdewadi, Chakan Taluka-Khed, Pune – 410 501, Maharashtra, India",
+      "replacement": "135 Example Road, Pune, Maharashtra 411035, India"
+    },
+    {
+      "category": "full_name",
+      "original": "Rohit Kushal Hegde",
+      "replacement": "Alex Morgan 5"
+    },
+    {
+      "category": "company_name",
+      "original": "Makalu Family Trust",
+      "replacement": "Example Industries 7"
+    },
+    {
+      "category": "company_name",
+      "original": "Kanchenjunga Family Trust",
+      "replacement": "Example Industries 10"
+    },
+    {
+      "category": "address",
+      "original": "Plot No. J-25, Taloja Industrial Area, Village Padghe, Taluka Panvel, Raigad – 410 208, Maharashtra, India",
+      "replacement": "136 Example Road, Pune, Maharashtra 411036, India"
+    },
+    {
+      "category": "address",
+      "original": "11/3, 11/4 and 11/5, Village Birdewadi, Chakan Taluka - Khed, Pune – 410 501, Maharashtra, India",
+      "replacement": "133 Example Road, Pune, Maharashtra 411033, India"
+    },
+    {
+      "category": "address",
+      "original": "Plot No. 5, Chakan Industrial Area, Phase II, Village Khalumbre, Taluka Khed, Pune – 410 501, Maharashtra, India",
+      "replacement": "137 Example Road, Pune, Maharashtra 411037, India"
+    },
+    {
+      "category": "full_name",
+      "original": "Rakhi Girija Shetty",
+      "replacement": "Alex Morgan 6"
+    },
+    {
+      "category": "company_name",
+      "original": "Nuvama Wealth Management Limited",
+      "replacement": "Example Industries 39"
+    },
+    {
+      "category": "company_name",
+      "original": "ICICI Securities Limited",
+      "replacement": "Example Industries 41"
+    },
+    {
+      "category": "company_name",
+      "original": "HDFC Bank Limited",
+      "replacement": "Example Industries 44"
+    },
+    {
+      "category": "company_name",
+      "original": "ICICI Securities",
+      "replacement": "Example Industries 56"
+    },
+    {
+      "category": "company_name",
+      "original": "ICICI Securities Limited",
+      "replacement": "Example Industries 41"
+    },
+    {
+      "category": "company_name",
+      "original": "CARE Ratings Limited",
+      "replacement": "Example Industries 21"
+    },
+    {
+      "category": "company_name",
+      "original": "Nuvama",
+      "replacement": "Example Industries 40"
+    },
+    {
+      "category": "company_name",
+      "original": "Nuvama Wealth Management Limited",
+      "replacement": "Example Industries 39"
+    },
+    {
+      "category": "full_name",
+      "original": "Kushal Subbayya Hegde",
+      "replacement": "Alex Morgan 2"
+    },
+    {
+      "category": "full_name",
+      "original": "Pushpa Kushal Hegde",
+      "replacement": "Alex Morgan 3"
+    },
+    {
+      "category": "full_name",
+      "original": "Rajesh Kushal Hegde",
+      "replacement": "Alex Morgan 4"
+    },
+    {
+      "category": "full_name",
+      "original": "Rohit Kushal Hegde",
+      "replacement": "Alex Morgan 5"
+    },
+    {
+      "category": "company_name",
+      "original": "ICICI Bank Limited",
+      "replacement": "Example Industries 45"
+    },
+    {
+      "category": "company_name",
+      "original": "HDFC Bank Limited",
+      "replacement": "Example Industries 44"
+    },
+    {
+      "category": "company_name",
+      "original": "MUFG Intime India Private Limited",
+      "replacement": "Example Industries 42"
+    },
+    {
+      "category": "company_name",
+      "original": "Link Intime India Private Limited",
+      "replacement": "Example Industries 43"
+    },
+    {
+      "category": "company_name",
+      "original": "MUFG Intime India Private Limited",
+      "replacement": "Example Industries 42"
+    },
+    {
+      "category": "company_name",
+      "original": "Link Intime India Private Limited",
+      "replacement": "Example Industries 43"
+    },
+    {
+      "category": "company_name",
+      "original": "HDFC Bank Limited",
+      "replacement": "Example Industries 44"
+    },
+    {
+      "category": "company_name",
+      "original": "ICICI Bank Limited",
+      "replacement": "Example Industries 45"
+    },
+    {
+      "category": "company_name",
+      "original": "BSE Limited",
+      "replacement": "Example Industries 54"
+    },
+    {
+      "category": "company_name",
+      "original": "National Stock Exchange of India Limited",
+      "replacement": "Example Industries 55"
+    },
+    {
+      "category": "company_name",
+      "original": "Nuvama Wealth Management Limited",
+      "replacement": "Example Industries 39"
+    },
+    {
+      "category": "company_name",
+      "original": "ICICI Securities Limited",
+      "replacement": "Example Industries 41"
+    },
+    {
+      "category": "company_name",
+      "original": "BSE Limited",
+      "replacement": "Example Industries 54"
+    },
+    {
+      "category": "company_name",
+      "original": "Securities and Exchange Board of India",
+      "replacement": "Example Industries 53"
+    },
+    {
+      "category": "company_name",
+      "original": "National Payments Corporation",
+      "replacement": "Example Industries 57"
+    },
+    {
+      "category": "company_name",
+      "original": "National Securities Depository Limited",
+      "replacement": "Example Industries 58"
+    },
+    {
+      "category": "company_name",
+      "original": "National Stock Exchange of India Limited",
+      "replacement": "Example Industries 55"
+    },
+    {
+      "category": "company_name",
+      "original": "Securities and Exchange Board of India",
+      "replacement": "Example Industries 53"
+    },
+    {
+      "category": "company_name",
+      "original": "Securities and Exchange Board of India",
+      "replacement": "Example Industries 53"
+    },
+    {
+      "category": "company_name",
+      "original": "Securities and Exchange Board of India",
+      "replacement": "Example Industries 53"
+    },
+    {
+      "category": "company_name",
+      "original": "Securities and Exchange Board of India",
+      "replacement": "Example Industries 53"
+    },
+    {
+      "category": "company_name",
+      "original": "Securities and Exchange Board of India",
+      "replacement": "Example Industries 53"
+    },
+    {
+      "category": "company_name",
+      "original": "Securities and Exchange Board of India",
+      "replacement": "Example Industries 53"
+    },
+    {
+      "category": "company_name",
+      "original": "Securities and Exchange Board of India",
+      "replacement": "Example Industries 53"
+    },
+    {
+      "category": "company_name",
+      "original": "Securities and Exchange Board of India",
+      "replacement": "Example Industries 53"
+    },
+    {
+      "category": "company_name",
+      "original": "Securities and Exchange Board of India",
+      "replacement": "Example Industries 53"
+    },
+    {
+      "category": "company_name",
+      "original": "Securities and Exchange Board of India",
+      "replacement": "Example Industries 53"
+    },
+    {
+      "category": "company_name",
+      "original": "Securities and Exchange Board of India",
+      "replacement": "Example Industries 53"
+    },
+    {
+      "category": "company_name",
+      "original": "Securities and Exchange Board of India",
+      "replacement": "Example Industries 53"
+    },
+    {
+      "category": "company_name",
+      "original": "Precision Wires India Limited",
+      "replacement": "Example Industries 59"
+    },
+    {
+      "category": "company_name",
+      "original": "Solar Energy Corporation",
+      "replacement": "Example Industries 60"
+    },
+    {
+      "category": "full_name",
+      "original": "Kushal Subbayya Hegde",
+      "replacement": "Alex Morgan 2"
+    },
+    {
+      "category": "full_name",
+      "original": "Pushpa Kushal Hegde",
+      "replacement": "Alex Morgan 3"
+    },
+    {
+      "category": "full_name",
+      "original": "Rajesh Kushal Hegde",
+      "replacement": "Alex Morgan 4"
+    },
+    {
+      "category": "full_name",
+      "original": "Rohit Kushal Hegde",
+      "replacement": "Alex Morgan 5"
+    },
+    {
+      "category": "full_name",
+      "original": "Rakhi Girija Shetty",
+      "replacement": "Alex Morgan 6"
+    },
+    {
+      "category": "company_name",
+      "original": "Dhaulagiri Family Trust",
+      "replacement": "Example Industries 5"
+    },
+    {
+      "category": "company_name",
+      "original": "Everest Family Trust",
+      "replacement": "Example Industries 6"
+    },
+    {
+      "category": "company_name",
+      "original": "Makalu Family Trust",
+      "replacement": "Example Industries 7"
+    },
+    {
+      "category": "company_name",
+      "original": "Broad Family Trust",
+      "replacement": "Example Industries 8"
+    },
+    {
+      "category": "company_name",
+      "original": "Annapurna Family Trust",
+      "replacement": "Example Industries 9"
+    },
+    {
+      "category": "company_name",
+      "original": "Kanchenjunga Family Trust",
+      "replacement": "Example Industries 10"
+    },
+    {
+      "category": "full_name",
+      "original": "Maithili Rajesh Hegde",
+      "replacement": "Alex Morgan 37"
+    },
+    {
+      "category": "full_name",
+      "original": "Katyayani Balasubramanian",
+      "replacement": "Alex Morgan 38"
+    },
+    {
+      "category": "full_name",
+      "original": "Kushal Hegde",
+      "replacement": "Alex Morgan 39"
+    },
+    {
+      "category": "full_name",
+      "original": "Kushal Hegde",
+      "replacement": "Alex Morgan 39"
+    },
+    {
+      "category": "full_name",
+      "original": "Kushal Hegde",
+      "replacement": "Alex Morgan 39"
+    },
+    {
+      "category": "full_name",
+      "original": "Rakhi Girija Shetty",
+      "replacement": "Alex Morgan 6"
+    },
+    {
+      "category": "company_name",
+      "original": "Dhaulagiri Family Trust",
+      "replacement": "Example Industries 5"
+    },
+    {
+      "category": "company_name",
+      "original": "Broad Family Trust",
+      "replacement": "Example Industries 8"
+    },
+    {
+      "category": "company_name",
+      "original": "Annapurna Family Trust",
+      "replacement": "Example Industries 9"
+    },
+    {
+      "category": "company_name",
+      "original": "Kanchenjunga Family Trust",
+      "replacement": "Example Industries 10"
+    },
+    {
+      "category": "full_name",
+      "original": "Rajesh Hegde",
+      "replacement": "Alex Morgan 40"
+    },
+    {
+      "category": "full_name",
+      "original": "Katyayani Balasubramanian",
+      "replacement": "Alex Morgan 38"
+    },
+    {
+      "category": "company_name",
+      "original": "Malabar India Fund Limited",
+      "replacement": "Example Industries 61"
+    },
+    {
+      "category": "company_name",
+      "original": "Parijat Foundation",
+      "replacement": "Example Industries 62"
+    },
+    {
+      "category": "full_name",
+      "original": "Kushal Subbayya Hegde",
+      "replacement": "Alex Morgan 2"
+    },
+    {
+      "category": "full_name",
+      "original": "Pushpa Kushal Hegde",
+      "replacement": "Alex Morgan 3"
+    },
+    {
+      "category": "full_name",
+      "original": "Rajesh Kushal Hegde",
+      "replacement": "Alex Morgan 4"
+    },
+    {
+      "category": "full_name",
+      "original": "Rohit Kushal Hegde",
+      "replacement": "Alex Morgan 5"
+    },
+    {
+      "category": "full_name",
+      "original": "Rakhi Girija Shetty",
+      "replacement": "Alex Morgan 6"
+    },
+    {
+      "category": "company_name",
+      "original": "Dhaulagiri Family Trust",
+      "replacement": "Example Industries 5"
+    },
+    {
+      "category": "company_name",
+      "original": "Everest Family Trust",
+      "replacement": "Example Industries 6"
+    },
+    {
+      "category": "company_name",
+      "original": "Makalu Family Trust",
+      "replacement": "Example Industries 7"
+    },
+    {
+      "category": "company_name",
+      "original": "Broad Family Trust",
+      "replacement": "Example Industries 8"
+    },
+    {
+      "category": "company_name",
+      "original": "Annapurna Family Trust",
+      "replacement": "Example Industries 9"
+    },
+    {
+      "category": "company_name",
+      "original": "Kanchenjunga Family Trust",
+      "replacement": "Example Industries 10"
+    },
+    {
+      "category": "full_name",
+      "original": "Kushal Subbayya Hegde",
+      "replacement": "Alex Morgan 2"
+    },
+    {
+      "category": "full_name",
+      "original": "Pushpa Kushal Hegde",
+      "replacement": "Alex Morgan 3"
+    },
+    {
+      "category": "full_name",
+      "original": "Rajesh Kushal Hegde",
+      "replacement": "Alex Morgan 4"
+    },
+    {
+      "category": "full_name",
+      "original": "Rohit Kushal Hegde",
+      "replacement": "Alex Morgan 5"
+    },
+    {
+      "category": "full_name",
+      "original": "Rakhi Girija Shetty",
+      "replacement": "Alex Morgan 6"
+    },
+    {
+      "category": "company_name",
+      "original": "Dhaulagiri Family Trust",
+      "replacement": "Example Industries 5"
+    },
+    {
+      "category": "company_name",
+      "original": "Everest Family Trust",
+      "replacement": "Example Industries 6"
+    },
+    {
+      "category": "company_name",
+      "original": "Makalu Family Trust",
+      "replacement": "Example Industries 7"
+    },
+    {
+      "category": "company_name",
+      "original": "Broad Family Trust",
+      "replacement": "Example Industries 8"
+    },
+    {
+      "category": "company_name",
+      "original": "Annapurna Family Trust",
+      "replacement": "Example Industries 9"
+    },
+    {
+      "category": "company_name",
+      "original": "Kanchenjunga Family Trust",
+      "replacement": "Example Industries 10"
+    },
+    {
+      "category": "full_name",
+      "original": "Kushal Subbayya Hegde",
+      "replacement": "Alex Morgan 2"
+    },
+    {
+      "category": "full_name",
+      "original": "Pushpa Kushal Hegde",
+      "replacement": "Alex Morgan 3"
+    },
+    {
+      "category": "full_name",
+      "original": "Rajesh Kushal Hegde",
+      "replacement": "Alex Morgan 4"
+    },
+    {
+      "category": "full_name",
+      "original": "Rohit Kushal Hegde",
+      "replacement": "Alex Morgan 5"
+    },
+    {
+      "category": "full_name",
+      "original": "Rakhi Girija Shetty",
+      "replacement": "Alex Morgan 6"
+    },
+    {
+      "category": "full_name",
+      "original": "Rakhi Girija Shetty",
+      "replacement": "Alex Morgan 6"
+    },
+    {
+      "category": "company_name",
+      "original": "Dhaulagiri Family Trust",
+      "replacement": "Example Industries 5"
+    },
+    {
+      "category": "company_name",
+      "original": "Everest Family Trust",
+      "replacement": "Example Industries 6"
+    },
+    {
+      "category": "company_name",
+      "original": "Makalu Family Trust",
+      "replacement": "Example Industries 7"
+    },
+    {
+      "category": "company_name",
+      "original": "Broad Family Trust",
+      "replacement": "Example Industries 8"
+    },
+    {
+      "category": "company_name",
+      "original": "Annapurna Family Trust",
+      "replacement": "Example Industries 9"
+    },
+    {
+      "category": "company_name",
+      "original": "Kanchenjunga Family Trust",
+      "replacement": "Example Industries 10"
+    },
+    {
+      "category": "full_name",
+      "original": "Maithili Rajesh Hegde",
+      "replacement": "Alex Morgan 37"
+    },
+    {
+      "category": "full_name",
+      "original": "Maithili Rajesh Hegde",
+      "replacement": "Alex Morgan 37"
+    },
+    {
+      "category": "full_name",
+      "original": "Katyayani Balasubramanian",
+      "replacement": "Alex Morgan 38"
+    },
+    {
+      "category": "full_name",
+      "original": "Katyayani Balasubramanian",
+      "replacement": "Alex Morgan 38"
+    },
+    {
+      "category": "company_name",
+      "original": "Dhaulagiri Family Trust",
+      "replacement": "Example Industries 5"
+    },
+    {
+      "category": "full_name",
+      "original": "Kushal Subbayya Hegde",
+      "replacement": "Alex Morgan 2"
+    },
+    {
+      "category": "company_name",
+      "original": "Makalu Family Trust",
+      "replacement": "Example Industries 7"
+    },
+    {
+      "category": "full_name",
+      "original": "Kushal Subbayya Hegde",
+      "replacement": "Alex Morgan 2"
+    },
+    {
+      "category": "company_name",
+      "original": "Everest Family Trust",
+      "replacement": "Example Industries 6"
+    },
+    {
+      "category": "full_name",
+      "original": "Kushal Subbayya Hegde",
+      "replacement": "Alex Morgan 2"
+    },
+    {
+      "category": "company_name",
+      "original": "Kanchenjunga Family Trust",
+      "replacement": "Example Industries 10"
+    },
+    {
+      "category": "full_name",
+      "original": "Pushpa Kushal Hegde",
+      "replacement": "Alex Morgan 3"
+    },
+    {
+      "category": "company_name",
+      "original": "Annapurna Family Trust",
+      "replacement": "Example Industries 9"
+    },
+    {
+      "category": "full_name",
+      "original": "Pushpa Kushal Hegde",
+      "replacement": "Alex Morgan 3"
+    },
+    {
+      "category": "company_name",
+      "original": "Broad Family Trust",
+      "replacement": "Example Industries 8"
+    },
+    {
+      "category": "full_name",
+      "original": "Pushpa Kushal Hegde",
+      "replacement": "Alex Morgan 3"
+    },
+    {
+      "category": "full_name",
+      "original": "Kushal Hegde",
+      "replacement": "Alex Morgan 39"
+    },
+    {
+      "category": "full_name",
+      "original": "DM Shetty",
+      "replacement": "Alex Morgan 41"
+    },
+    {
+      "category": "full_name",
+      "original": "Gopal BO",
+      "replacement": "Alex Morgan 42"
+    },
+    {
+      "category": "full_name",
+      "original": "Kushal Hegde",
+      "replacement": "Alex Morgan 39"
+    },
+    {
+      "category": "full_name",
+      "original": "Karunakar Bhandary",
+      "replacement": "Alex Morgan 43"
+    },
+    {
+      "category": "full_name",
+      "original": "SA Shetty",
+      "replacement": "Alex Morgan 44"
+    },
+    {
+      "category": "full_name",
+      "original": "Kushal Hegde",
+      "replacement": "Alex Morgan 39"
+    },
+    {
+      "category": "full_name",
+      "original": "Jayaram Shetty",
+      "replacement": "Alex Morgan 45"
+    },
+    {
+      "category": "full_name",
+      "original": "Kushal Hegde",
+      "replacement": "Alex Morgan 39"
+    },
+    {
+      "category": "full_name",
+      "original": "Karunakar Hegde",
+      "replacement": "Alex Morgan 46"
+    },
+    {
+      "category": "company_name",
+      "original": "Karunakar Hegde HUF",
+      "replacement": "Example Industries 63"
+    },
+    {
+      "category": "full_name",
+      "original": "Karunakar Hegde",
+      "replacement": "Alex Morgan 46"
+    },
+    {
+      "category": "full_name",
+      "original": "Rajesh Kushal Hegde",
+      "replacement": "Alex Morgan 4"
+    },
+    {
+      "category": "full_name",
+      "original": "Narayana B. Shetty",
+      "replacement": "Alex Morgan 47"
+    },
+    {
+      "category": "full_name",
+      "original": "Kushal Hegde",
+      "replacement": "Alex Morgan 39"
+    },
+    {
+      "category": "company_name",
+      "original": "Shubhkamal Leasing and Investment Private Limited",
+      "replacement": "Example Industries 64"
+    },
+    {
+      "category": "full_name",
+      "original": "Rohit Hegde",
+      "replacement": "Alex Morgan 48"
+    },
+    {
+      "category": "company_name",
+      "original": "Karunakar Hegde HUF",
+      "replacement": "Example Industries 63"
+    },
+    {
+      "category": "full_name",
+      "original": "Rajesh Kushal Hegde",
+      "replacement": "Alex Morgan 4"
+    },
+    {
+      "category": "company_name",
+      "original": "Shubhkamal Leasing and Investment Private Limited",
+      "replacement": "Example Industries 64"
+    },
+    {
+      "category": "full_name",
+      "original": "Rajesh Hegde",
+      "replacement": "Alex Morgan 40"
+    },
+    {
+      "category": "full_name",
+      "original": "Vijay Hegde",
+      "replacement": "Alex Morgan 49"
+    },
+    {
+      "category": "full_name",
+      "original": "Rohit Hegde",
+      "replacement": "Alex Morgan 48"
+    },
+    {
+      "category": "full_name",
+      "original": "Vijay Hegde",
+      "replacement": "Alex Morgan 49"
+    },
+    {
+      "category": "full_name",
+      "original": "Kushal Hegde",
+      "replacement": "Alex Morgan 39"
+    },
+    {
+      "category": "full_name",
+      "original": "Rajesh Hegde",
+      "replacement": "Alex Morgan 40"
+    },
+    {
+      "category": "full_name",
+      "original": "Rohit Hegde",
+      "replacement": "Alex Morgan 48"
+    },
+    {
+      "category": "full_name",
+      "original": "Kushal Hegde",
+      "replacement": "Alex Morgan 39"
+    },
+    {
+      "category": "full_name",
+      "original": "Rajesh Hegde",
+      "replacement": "Alex Morgan 40"
+    },
+    {
+      "category": "full_name",
+      "original": "Rohit Hegde",
+      "replacement": "Alex Morgan 48"
+    },
+    {
+      "category": "full_name",
+      "original": "Pushpa Hegde",
+      "replacement": "Alex Morgan 15"
+    },
+    {
+      "category": "full_name",
+      "original": "Kushal Subbayya Hegde",
+      "replacement": "Alex Morgan 2"
+    },
+    {
+      "category": "full_name",
+      "original": "Pushpa Kushal Hegde",
+      "replacement": "Alex Morgan 3"
+    },
+    {
+      "category": "full_name",
+      "original": "Rajesh Kushal Hegde",
+      "replacement": "Alex Morgan 4"
+    },
+    {
+      "category": "full_name",
+      "original": "Rohit Kushal Hegde",
+      "replacement": "Alex Morgan 5"
+    },
+    {
+      "category": "full_name",
+      "original": "Kushal Subbayya Hegde",
+      "replacement": "Alex Morgan 2"
+    },
+    {
+      "category": "address",
+      "original": "S. no. 245/ 104, Pushpakamal, Deccan Gymkhana Society, lane no. 3 Prabhat Road, opposite PYC basketball court, Deccan Gymkhana, Pune – 411 004 Maharashtra, India",
+      "replacement": "138 Example Road, Pune, Maharashtra 411038, India"
+    },
+    {
+      "category": "full_name",
+      "original": "Rajesh Kushal Hegde",
+      "replacement": "Alex Morgan 4"
+    },
+    {
+      "category": "address",
+      "original": "12 Buena Monte, NCL co-operative housing society, Panchvati, Pashan, Pune – 411 008, Maharashtra, India",
+      "replacement": "139 Example Road, Pune, Maharashtra 411039, India"
+    },
+    {
+      "category": "full_name",
+      "original": "Rohit Kushal Hegde",
+      "replacement": "Alex Morgan 5"
+    },
+    {
+      "category": "address",
+      "original": "Apartment, Flat – 1, S. no. 245/ 104, Prabhat Road Lane no. 3, Shivaji Nagar, Deccan Gymkhana, Pune – 411 004, Maharashtra, India",
+      "replacement": "140 Example Road, Pune, Maharashtra 411040, India"
+    },
+    {
+      "category": "full_name",
+      "original": "Rakhi Girija Shetty",
+      "replacement": "Alex Morgan 6"
+    },
+    {
+      "category": "address",
+      "original": "3 Prabhat Road, opposite PYC basketball court, Erandawane, Deccan Gymkhana, Pune – 411 004 Maharashtra, India",
+      "replacement": "141 Example Road, Pune, Maharashtra 411041, India"
+    },
+    {
+      "category": "full_name",
+      "original": "Dinesh Hirachand Munot",
+      "replacement": "Alex Morgan 13"
+    },
+    {
+      "category": "address",
+      "original": "Bunglow, Senapati Bapat Road, behind Sahara Hotel, Shivajinagar, Model Colony, Pune – 411 016, Maharashtra, India",
+      "replacement": "142 Example Road, Pune, Maharashtra 411042, India"
+    },
+    {
+      "category": "full_name",
+      "original": "Ajay Shriram Patil",
+      "replacement": "Alex Morgan 14"
+    },
+    {
+      "category": "address",
+      "original": "602, Gopalkrupa Apartment, Bhonde colony, Prabhat Road, Erandawane, Pune – 411 004, Maharashtra, India",
+      "replacement": "143 Example Road, Pune, Maharashtra 411043, India"
+    },
+    {
+      "category": "full_name",
+      "original": "Ram Kumar Tiwari",
+      "replacement": "Alex Morgan 50"
+    },
+    {
+      "category": "address",
+      "original": "259, JK Road, Minal Residency, Huzur, Govindpura, Bhopal – 462 023, Madhya Pradesh, India",
+      "replacement": "144 Example Road, Pune, Maharashtra 411044, India"
+    },
+    {
+      "category": "full_name",
+      "original": "Indu Jacob",
+      "replacement": "Alex Morgan 51"
+    },
+    {
+      "category": "address",
+      "original": "Society, Pashan Road, Pune – 411 008, Maharashtra, India",
+      "replacement": "145 Example Road, Pune, Maharashtra 411045, India"
+    },
+    {
+      "category": "company_name",
+      "original": "Nuvama",
+      "replacement": "Example Industries 40"
+    },
+    {
+      "category": "company_name",
+      "original": "Nuvama",
+      "replacement": "Example Industries 40"
+    },
+    {
+      "category": "company_name",
+      "original": "Nuvama",
+      "replacement": "Example Industries 40"
+    },
+    {
+      "category": "company_name",
+      "original": "Nuvama",
+      "replacement": "Example Industries 40"
+    },
+    {
+      "category": "company_name",
+      "original": "Nuvama",
+      "replacement": "Example Industries 40"
+    },
+    {
+      "category": "address",
+      "original": "Road, Pune – 411 038",
+      "replacement": "146 Example Road, Pune, Maharashtra 411046, India"
+    },
+    {
+      "category": "email",
+      "original": "parag.pansare@kirtanepandit.com",
+      "replacement": "alex.morgan17@example.com"
+    },
+    {
+      "category": "phone",
+      "original": "+ 91 20 6729 5100",
+      "replacement": "+91 90000 00020"
+    },
+    {
+      "category": "address",
+      "original": "Flat No. 102, Sai Complex Shaniwar Peth, Pune – 411 030 Maharashtra, India",
+      "replacement": "147 Example Road, Pune, Maharashtra 411047, India"
+    },
+    {
+      "category": "email",
+      "original": "hingnetare@gmail.com",
+      "replacement": "alex.morgan40@example.com"
+    }
+  ],
+  "replacement_maps": {
+    "full_name": {
+      "sarthak malvadkar": "Alex Morgan 1",
+      "kushal subbayya hegde": "Alex Morgan 2",
+      "pushpa kushal hegde": "Alex Morgan 3",
+      "rajesh kushal hegde": "Alex Morgan 4",
+      "rohit kushal hegde": "Alex Morgan 5",
+      "rakhi girija shetty": "Alex Morgan 6",
+      "sandesh bhagwat": "Alex Morgan 7",
+      "amod joshi": "Alex Morgan 8",
+      "ganesh prasad": "Alex Morgan 9",
+      "karunakar n. bhandary": "Alex Morgan 10",
+      "narayna b. shetty": "Alex Morgan 11",
+      "jayaram n. shetty": "Alex Morgan 12",
+      "dinesh hirachand munot": "Alex Morgan 13",
+      "ajay shriram patil": "Alex Morgan 14",
+      "pushpa hegde": "Alex Morgan 15",
+      "lokesh shah": "Alex Morgan 16",
+      "soumavo sarkar": "Alex Morgan 17",
+      "kishan rastogi": "Alex Morgan 18",
+      "abhijit diwan": "Alex Morgan 19",
+      "prakash boricha": "Alex Morgan 20",
+      "shanti gopalkrishnan": "Alex Morgan 21",
+      "eric bacha": "Alex Morgan 22",
+      "sachin gawade": "Alex Morgan 23",
+      "pravin teli": "Alex Morgan 24",
+      "siddharth jadhav": "Alex Morgan 25",
+      "tushar gavankar": "Alex Morgan 26",
+      "varun badai": "Alex Morgan 27",
+      "lalit muljibhai sarvaiya": "Alex Morgan 28",
+      "hitesh ramani": "Alex Morgan 29",
+      "chitra raste": "Alex Morgan 30",
+      "sharmila joshi": "Alex Morgan 31",
+      "cherag gyara": "Alex Morgan 32",
+      "manisha shukla": "Alex Morgan 33",
+      "tushar wakhele": "Alex Morgan 34",
+      "ashish mathew pulloor": "Alex Morgan 35",
+      "anand soni": "Alex Morgan 36",
+      "maithili rajesh hegde": "Alex Morgan 37",
+      "katyayani balasubramanian": "Alex Morgan 38",
+      "kushal hegde": "Alex Morgan 39",
+      "rajesh hegde": "Alex Morgan 40",
+      "dm shetty": "Alex Morgan 41",
+      "gopal bo": "Alex Morgan 42",
+      "karunakar bhandary": "Alex Morgan 43",
+      "sa shetty": "Alex Morgan 44",
+      "jayaram shetty": "Alex Morgan 45",
+      "karunakar hegde": "Alex Morgan 46",
+      "narayana b. shetty": "Alex Morgan 47",
+      "rohit hegde": "Alex Morgan 48",
+      "vijay hegde": "Alex Morgan 49",
+      "ram kumar tiwari": "Alex Morgan 50",
+      "indu jacob": "Alex Morgan 51"
+    },
+    "email": {
+      "cs.connect@kshinternational.com": "alex.morgan1@example.com",
+      "sarthak.malvadkar@kshinterantional.com": "alex.morgan2@example.com",
+      "ksh.ipo@nuvama.com": "alex.morgan3@example.com",
+      "customerservice.mb@nuvama.com": "alex.morgan4@example.com",
+      "ksh@icicisecurities.com": "alex.morgan5@example.com",
+      "customercare@icicisecurities.com": "alex.morgan6@example.com",
+      "prakash.boricha@nuvama.com": "alex.morgan7@example.com",
+      "sheetal.parab@nuvama.com": "alex.morgan8@example.com",
+      "ipo@trilegal.com": "alex.morgan9@example.com",
+      "kshinternational.ipo@in.mpms.mufg.com": "alex.morgan10@example.com",
+      "siddharth.jadhav@hdfcbank.com": "alex.morgan11@example.com",
+      "sachin.gawade@hdfcbank.com": "alex.morgan12@example.com",
+      "eric.bacha@hdfcbank.com": "alex.morgan13@example.com",
+      "tushar.gavankar@hdfcbank.com": "alex.morgan14@example.com",
+      "pravin.teli2@hdfcbank.com": "alex.morgan15@example.com",
+      "ipocmg@icicibank.com": "alex.morgan16@example.com",
+      "parag.pansare@kirtanepandit.com": "alex.morgan17@example.com",
+      "hitesh.ramani@citi.com": "alex.morgan18@example.com",
+      "pro@eximbankindia.in": "alex.morgan19@example.com",
+      "sharmila.joshi@indusind.com": "alex.morgan20@example.com",
+      "cherag.gyara@icicibank.com": "alex.morgan21@example.com",
+      "manisha.shukla@hdfcbank.com": "alex.morgan22@example.com",
+      "rm6.ifbpune@sbi.co.in": "alex.morgan23@example.com",
+      "ashishmp@federalbank.co.in": "alex.morgan24@example.com",
+      "anand.soni@bajajfinserv.in": "alex.morgan25@example.com",
+      "alex.morgan1@example.com": "alex.morgan26@example.com",
+      "alex.morgan3@example.com": "alex.morgan27@example.com",
+      "alex.morgan5@example.com": "alex.morgan28@example.com",
+      "alex.morgan10@example.com": "alex.morgan29@example.com",
+      "alex.morgan29@example.com": "alex.morgan30@example.com",
+      "alex.morgan30@example.com": "alex.morgan31@example.com",
+      "alex.morgan31@example.com": "alex.morgan32@example.com",
+      "alex.morgan32@example.com": "alex.morgan33@example.com",
+      "alex.morgan4@example.com": "alex.morgan34@example.com",
+      "alex.morgan6@example.com": "alex.morgan35@example.com",
+      "alex.morgan28@example.com": "alex.morgan36@example.com",
+      "alex.morgan35@example.com": "alex.morgan37@example.com",
+      "alex.morgan36@example.com": "alex.morgan38@example.com",
+      "alex.morgan37@example.com": "alex.morgan39@example.com",
+      "hingnetare@gmail.com": "alex.morgan40@example.com"
+    },
+    "phone": {
+      "+ 91 20 4505 3237": "+91 90000 00001",
+      "+ 91 20 45053237": "+91 90000 00002",
+      "+91 22 40094400": "+91 90000 00003",
+      "+91 22 6807 7100": "+91 90000 00004",
+      "+ 91 22 4009 4400": "+91 90000 00005",
+      "+91 22 4079 1000": "+91 90000 00006",
+      "+91 22 30752929": "+91 90000 00007",
+      "+91 22 30752928": "+91 90000 00008",
+      "+91 22 30752914": "+91 90000 00009",
+      "022-68052182": "+91 90000 00010",
+      "+ 91 (20) 6729 5100": "+91 90000 00011",
+      "+91 20 6606 4494": "+91 90000 00012",
+      "+91 20 2640 3100": "+91 90000 00013",
+      "+91-20-26234000": "+91 90000 00014",
+      "+ 91 8879770456": "+91 90000 00015",
+      "+91 20 6769 4648": "+91 90000 00016",
+      "+91 20 2561 8211": "+91 90000 00017",
+      "+91 20 7157 6403": "+91 90000 00018",
+      "+91 22 4009 4400": "+91 90000 00019",
+      "+ 91 20 6729 5100": "+91 90000 00020"
+    },
+    "company_name": {
+      "ksh international limited": "Example Industries 1",
+      "bhandary metal extrusion private limited": "Example Industries 2",
+      "ksh international private limited": "Example Industries 3",
+      "care analytics and advisory private limited": "Example Industries 4",
+      "dhaulagiri family trust": "Example Industries 5",
+      "everest family trust": "Example Industries 6",
+      "makalu family trust": "Example Industries 7",
+      "broad family trust": "Example Industries 8",
+      "annapurna family trust": "Example Industries 9",
+      "kanchenjunga family trust": "Example Industries 10",
+      "waterloo industrial park vi private limited": "Example Industries 11",
+      "kirtane & pandit llp": "Example Industries 12",
+      "al-ahleia switchgear co.": "Example Industries 13",
+      "bharat bijlee limited": "Example Industries 14",
+      "georgia transformer corporation": "Example Industries 15",
+      "nidec industrial automation india private limited": "Example Industries 16",
+      "virginia transformer corporation": "Example Industries 17",
+      "elantas beck india limited": "Example Industries 18",
+      "hindalco industries limited": "Example Industries 19",
+      "savli copper products private limited": "Example Industries 20",
+      "care ratings limited": "Example Industries 21",
+      "waterloo motors private limited": "Example Industries 22",
+      "ksh project management services private limited": "Example Industries 23",
+      "ksh infra park 5 private limited": "Example Industries 24",
+      "ksh infra park vi private limited": "Example Industries 25",
+      "ksh distriparks private limited": "Example Industries 26",
+      "ksh integrated logistics private limited": "Example Industries 27",
+      "kushal motors and electricals private limited": "Example Industries 28",
+      "waterloo industrial park i private limited": "Example Industries 29",
+      "waterloo industrial park ii private limited": "Example Industries 30",
+      "waterloo industrial park iii private limited": "Example Industries 31",
+      "waterloo industrial park iv private limited": "Example Industries 32",
+      "waterloo industrial park v private limited": "Example Industries 33",
+      "waterloo industrial park viii private limited": "Example Industries 34",
+      "waterloo industrial park ix private limited": "Example Industries 35",
+      "waterloo industrial park ix b private limited": "Example Industries 36",
+      "waterloo industrial park ix a private limited": "Example Industries 37",
+      "ksh infra park iv private limited": "Example Industries 38",
+      "nuvama wealth management limited": "Example Industries 39",
+      "nuvama": "Example Industries 40",
+      "icici securities limited": "Example Industries 41",
+      "mufg intime india private limited": "Example Industries 42",
+      "link intime india private limited": "Example Industries 43",
+      "hdfc bank limited": "Example Industries 44",
+      "icici bank limited": "Example Industries 45",
+      "citibank n.a.": "Example Industries 46",
+      "export-import bank of india": "Example Industries 47",
+      "indusind bank limited": "Example Industries 48",
+      "icici bank": "Example Industries 49",
+      "state bank of india": "Example Industries 50",
+      "the federal bank limited": "Example Industries 51",
+      "bajaj finance limited": "Example Industries 52",
+      "securities and exchange board of india": "Example Industries 53",
+      "bse limited": "Example Industries 54",
+      "national stock exchange of india limited": "Example Industries 55",
+      "icici securities": "Example Industries 56",
+      "national payments corporation": "Example Industries 57",
+      "national securities depository limited": "Example Industries 58",
+      "precision wires india limited": "Example Industries 59",
+      "solar energy corporation": "Example Industries 60",
+      "malabar india fund limited": "Example Industries 61",
+      "parijat foundation": "Example Industries 62",
+      "karunakar hegde huf": "Example Industries 63",
+      "shubhkamal leasing and investment private limited": "Example Industries 64"
+    },
+    "address": {
+      "11/3, 11/4 and 11/5, village birdewadi, chakan taluka - khed, pune – 410 501, maharashtra, india;": "101 Example Road, Pune, Maharashtra 411001, India",
+      "201, tower 2, montreal business centre, off pallod farms, baner, pune – 411 045, maharashtra, india;": "102 Example Road, Pune, Maharashtra 411002, India",
+      "11/3, 11/4 and 11/5, village birdewadi, chakan taluka - khed, pune – 410 501, maharashtra, india and its corporate office at 201, tower 2, montreal business centre, off pallod farms, baner, pune – 411 045, maharashtra, india.": "103 Example Road, Pune, Maharashtra 411003, India",
+      "plot no. f-223, supa parner industrial park, mauje palve khurd, taluka parner, dist – ahmednagar, maharashtra – 414 301. the proposed plant will be developed in phases: phase i, named alpha i, with an installed capacity of 12,000 mt per annum, and phase ii, named beta i, with a proposed installed capacity of 18,000 mt per annum. currently, a consent to operate dated september 19, 2025, has been obtained from the maharashtra pollution control board for phase i cto and commercial production of phase i commenced in september 2025. phase ii is currently under construction, and actual production has not yet commenced.": "104 Example Road, Pune, Maharashtra 411004, India",
+      "pune – 410 501": "105 Example Road, Pune, Maharashtra 411005, India",
+      "pune 411 045 maharashtra, india": "106 Example Road, Pune, Maharashtra 411006, India",
+      "block a 1st and 2nd floor near akurdi railway station akurdi, pune – 411 044 maharashtra, india": "107 Example Road, Pune, Maharashtra 411007, India",
+      "taluka khed, district pune – 410 501": "108 Example Road, Pune, Maharashtra 411008, India",
+      "bandra east, mumbai – 400 051 maharashtra, india": "109 Example Road, Pune, Maharashtra 411009, India",
+      "marg prabhadevi, mumbai – 400 025 maharashtra, india": "110 Example Road, Pune, Maharashtra 411010, India",
+      "complex, bandra east mumbai 400 051": "111 Example Road, Pune, Maharashtra 411011, India",
+      "marg, lower parel (west) mumbai – 400 013": "112 Example Road, Pune, Maharashtra 411012, India",
+      "1st floor, l b s marg, vikhroli (west) mumbai 400083, (maharashtra), india": "113 Example Road, Pune, Maharashtra 411013, India",
+      "next to kanjurmarg railway station, kanjurmarg (east) mumbai – 400042, maharashtra, india": "114 Example Road, Pune, Maharashtra 411014, India",
+      "163, 5th floor, h.t.parekh marg backbay reclamation churchgate, mumbai – 400020": "115 Example Road, Pune, Maharashtra 411015, India",
+      "pune – 411 038": "116 Example Road, Pune, Maharashtra 411016, India",
+      "park, pune – 411 001 maharashtra, india": "117 Example Road, Pune, Maharashtra 411017, India",
+      "road shivaji nagar, pune – 411 004 maharashtra, india": "118 Example Road, Pune, Maharashtra 411018, India",
+      "pune – 411 001": "119 Example Road, Pune, Maharashtra 411019, India",
+      "road, pune – 411 001 maharashtra, india": "120 Example Road, Pune, Maharashtra 411020, India",
+      "pune – 411 003": "121 Example Road, Pune, Maharashtra 411021, India",
+      "complex, bandra (e) mumbai – 400 051, maharashtra, india": "122 Example Road, Pune, Maharashtra 411022, India",
+      "11/3, 11/4 and 11/5 village birdewadi chakan taluka - khed pune – 410 501": "123 Example Road, Pune, Maharashtra 411023, India",
+      "201, tower 2, montreal business centre, off pallod farms, baner pune – 411 045": "124 Example Road, Pune, Maharashtra 411024, India",
+      "801 - 804, wing a, building no 3, inspire bkc, g block, bandra kurla complex, bandra east, mumbai 400051, maharashtra, india": "125 Example Road, Pune, Maharashtra 411025, India",
+      "125 example road, pune, maharashtra 411025, india": "126 Example Road, Pune, Maharashtra 411026, India",
+      "marg, prabhadevi, mumbai 400025, maharashtra, india": "127 Example Road, Pune, Maharashtra 411027, India",
+      "127 example road, pune, maharashtra 411027, india": "128 Example Road, Pune, Maharashtra 411028, India",
+      "128 example road, pune, maharashtra 411028, india": "129 Example Road, Pune, Maharashtra 411029, India",
+      "129 example road, pune, maharashtra 411029, india": "130 Example Road, Pune, Maharashtra 411030, India",
+      "101, embassy 247, 1st floor, l b s marg, vikhroli (west), mumbai 400083, (maharashtra), india": "131 Example Road, Pune, Maharashtra 411031, India",
+      "131 example road, pune, maharashtra 411031, india": "132 Example Road, Pune, Maharashtra 411032, India",
+      "11/3, 11/4 and 11/5, village birdewadi, chakan taluka - khed, pune – 410 501, maharashtra, india": "133 Example Road, Pune, Maharashtra 411033, India",
+      "201, tower 2, montreal business centre, off pallod farms, baner, pune – 411 045, maharashtra, india": "134 Example Road, Pune, Maharashtra 411034, India",
+      "11/3, 11/4 and 11/5, village birdewadi, chakan taluka-khed, pune – 410 501, maharashtra, india": "135 Example Road, Pune, Maharashtra 411035, India",
+      "plot no. j-25, taloja industrial area, village padghe, taluka panvel, raigad – 410 208, maharashtra, india": "136 Example Road, Pune, Maharashtra 411036, India",
+      "plot no. 5, chakan industrial area, phase ii, village khalumbre, taluka khed, pune – 410 501, maharashtra, india": "137 Example Road, Pune, Maharashtra 411037, India",
+      "s. no. 245/ 104, pushpakamal, deccan gymkhana society, lane no. 3 prabhat road, opposite pyc basketball court, deccan gymkhana, pune – 411 004 maharashtra, india": "138 Example Road, Pune, Maharashtra 411038, India",
+      "12 buena monte, ncl co-operative housing society, panchvati, pashan, pune – 411 008, maharashtra, india": "139 Example Road, Pune, Maharashtra 411039, India",
+      "apartment, flat – 1, s. no. 245/ 104, prabhat road lane no. 3, shivaji nagar, deccan gymkhana, pune – 411 004, maharashtra, india": "140 Example Road, Pune, Maharashtra 411040, India",
+      "3 prabhat road, opposite pyc basketball court, erandawane, deccan gymkhana, pune – 411 004 maharashtra, india": "141 Example Road, Pune, Maharashtra 411041, India",
+      "bunglow, senapati bapat road, behind sahara hotel, shivajinagar, model colony, pune – 411 016, maharashtra, india": "142 Example Road, Pune, Maharashtra 411042, India",
+      "602, gopalkrupa apartment, bhonde colony, prabhat road, erandawane, pune – 411 004, maharashtra, india": "143 Example Road, Pune, Maharashtra 411043, India",
+      "259, jk road, minal residency, huzur, govindpura, bhopal – 462 023, madhya pradesh, india": "144 Example Road, Pune, Maharashtra 411044, India",
+      "society, pashan road, pune – 411 008, maharashtra, india": "145 Example Road, Pune, Maharashtra 411045, India",
+      "road, pune – 411 038": "146 Example Road, Pune, Maharashtra 411046, India",
+      "flat no. 102, sai complex shaniwar peth, pune – 411 030 maharashtra, india": "147 Example Road, Pune, Maharashtra 411047, India"
+    },
+    "ssn": {},
+    "credit_card": {},
+    "date_of_birth": {},
+    "ip_address": {}
+  }
+}
